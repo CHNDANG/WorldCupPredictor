@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T19:46:18.973792+00:00",
+  "updatedAt": "2026-11-29T01:06:16.118381+00:00",
   "provider": "ESPN public scoreboard + summary（当前源无比赛，保留上一份有效数据）",
   "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard",
   "matches": [
