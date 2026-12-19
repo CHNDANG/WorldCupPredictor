@@ -1,11 +1,11 @@
 {
   "database": "/home/runner/work/WorldCupPredictor/WorldCupPredictor/data/football_learning.sqlite3",
   "matches": 92,
-  "liveSnapshots": 2726,
-  "bookmakerOdds": 2750,
+  "liveSnapshots": 2727,
+  "bookmakerOdds": 2751,
   "predictions": 0,
-  "newsArticles": 12087,
-  "updatedAt": "2026-12-19T01:06:00.633398+00:00",
+  "newsArticles": 12097,
+  "updatedAt": "2026-12-19T06:50:08.209488+00:00",
   "storage": "D盘持久化数据库",
   "nextUse": [
     "用历史快照学习强队久攻不进时的总进球降温幅度",
