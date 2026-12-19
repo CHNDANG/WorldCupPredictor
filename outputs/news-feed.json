@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T13:01:27.555449+00:00",
+  "updatedAt": "2026-12-19T17:48:36.210026+00:00",
   "provider": "Google News RSS + ESPN RSS",
   "sources": [
     "Google 新闻 中文",
@@ -8,16 +8,52 @@
   ],
   "articles": [
     {
-      "id": "google-news-the-best-last-minute-football-gear-to-buy-this-christmas-2026-goal-com",
-      "title": "2026 年圣诞节最后一刻最值得购买的足球装备 - Goal.com",
-      "summary": "2026 年圣诞节最后一刻最值得购买的足球装备 Goal.com",
-      "originalTitle": "The best last-minute football gear to buy this Christmas 2026 - Goal.com",
-      "originalSummary": "The best last-minute football gear to buy this Christmas 2026  Goal.com",
+      "id": "google-news-brazil-uruguay-eye-fifa-action-against-aiff-over-unpaid-dues-sportscape-magazine",
+      "title": "巴西和乌拉圭关注国际足联针对 AIFF 未缴会费采取的行动 - Sportscape 杂志",
+      "summary": "巴西和乌拉圭关注国际足联针对 AIFF 未缴会费采取的行动 《Sportscape》杂志",
+      "originalTitle": "Brazil & Uruguay Eye FIFA Action Against AIFF Over Unpaid Dues - Sportscape Magazine",
+      "originalSummary": "Brazil & Uruguay Eye FIFA Action Against AIFF Over Unpaid Dues  Sportscape Magazine",
       "translation": "online",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOFFfZm5lc2ppVUtaRDZJNldyUl80Q0dTdnlaQ1czWTI2eG1rLXV5S3l1VjVaWGNFNDBNWUpRSVUwaDFtSXlpdWp1OG9URzJodTlHOG5KOG1tYVJlT1hrLXhleEt2NElfUXFwZHkyN2Y0YXhPTDkzTmxwOW01YkpEUnpxU0M0Q1Zz?oc=5",
-      "publishedAt": "2026-12-19T11:24:15+00:00",
-      "heat": 44
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTHpQRVlmNGI0b1J2SXRXSnFub25DaVk5MXRrbGZEV1d5RUhNSklsRzk2R2wyZ1lBUkdhUXVKNTJkSzVwNVhXV1lxNTRWOTdkRkpDVDBVNTA4UmtWcmF2dGJfUV92X0RiT1hqRlFBMzZYd0kweXBJOUFzRUViSnF6UUtsWQ?oc=5",
+      "publishedAt": "2026-12-19T15:35:44+00:00",
+      "heat": 52
+    },
+    {
+      "id": "google-news-sudan-asks-fifa-for-automatic-qualification-to-2030-world-cup-middle-east-monitor",
+      "title": "苏丹要求国际足联自动获得2030年世界杯参赛资格 - 中东观察",
+      "summary": "苏丹要求国际足联自动获得 2030 年世界杯参赛资格 Middle East Monitor",
+      "originalTitle": "Sudan asks FIFA for automatic qualification to 2030 World Cup - Middle East Monitor",
+      "originalSummary": "Sudan asks FIFA for automatic qualification to 2030 World Cup  Middle East Monitor",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZUp4T2lMME5fSmtCUm5SMmZoM2FlcVUxZGNWRnMwTVY0azVKWmJabFJEN25xQWZLZm80V2RBTFNYQnNITkNJTzQ0bHVVbll2S2JWV3lMaEVSMnROMGp0eHl5MTJfTUFsOURkM21qM1FYMnExaGtpUUhhZ2VHTzc5SlVtYWFhU3Rtbi1ucXFxQUV1RnBoMDZwZjh5OS1ZUGNBMmFucXFPeELSAa4BQVVfeXFMTVJkcWZncGlEazlYSFZVR1E1Q1Jwa3VYUGpLS1F6VkRoTWNBOWJyRzRDNnozT1ZUaVg1dlRxVjRFdzZMcVdsM2VRaDVYeWQ4UnVqaEthSTZWMVFkcXJFa01vZlNpaDJyU0VrRzU2aDVGUGZWVjExclBtT2hNNzBfS29xbENNNXZtZ1dWaFJiXzNTc1A1ZGxab2pPdm51MFEyUjA1Z0tqZFEybVF1eEhB?oc=5",
+      "publishedAt": "2026-12-19T14:14:00+00:00",
+      "heat": 60
+    },
+    {
+      "id": "google-news-indonesia-s-2027-football-calendar-from-asian-cups-to-world-cup-qualifiers-tempo-co-english",
+      "title": "印度尼西亚2027年足球赛历：从亚洲杯到世界杯预选赛 - Tempo.co",
+      "summary": "印度尼西亚 2027 年足球赛历：从亚洲杯到世界杯预选赛 Tempo.co",
+      "originalTitle": "Indonesia's 2027 Football Calendar: From Asian Cups to World Cup Qualifiers - Tempo.co English",
+      "originalSummary": "Indonesia's 2027 Football Calendar: From Asian Cups to World Cup Qualifiers  Tempo.co English",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYjJLX2dZTWkwV2pLUDZrOXJMS1dNWVJCdlpsNzhqMTIzR0Jrb29aeE9BVGZxRWhSS2dlZG1VOEVNMGlDQlN4WV9ZaEEtSVNoRjBNWGtRMVJjZGpLX29xTW1GV1RYWUJLVEhVVklZSEk1WWZfNTcyX2tYeXpNelQ2ODN2T1NFTWxha0dGdHAxdUNjRy04SGFYelpIWmhpaVZLcFlUNlN3M2tfdw?oc=5",
+      "publishedAt": "2026-12-19T12:30:00+00:00",
+      "heat": 52
+    },
+    {
+      "id": "google-news-italy-to-face-northern-ireland-in-2026-world-cup-playoffs-new-age-bd",
+      "title": "2026 年世界杯季后赛意大利队将迎战北爱尔兰 - New Age BD",
+      "summary": "意大利将在 2026 年世界杯季后赛中迎战北爱尔兰 New Age BD",
+      "originalTitle": "Italy to face Northern Ireland in 2026 World Cup playoffs - New Age BD",
+      "originalSummary": "Italy to face Northern Ireland in 2026 World Cup playoffs  New Age BD",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuTmFmYzIyRFdWV1A5X2VjUHJ6YzRFd29hbHVxM0p4NnNZbjNSWXp0Qk1vU2M1RF9fcmxXejVUVGhWOWRWWWJSaWhsaXNTanJFWmRBMHZFQ2NjRS1YZkN2UU13?oc=5",
+      "publishedAt": "2026-12-19T11:52:00+00:00",
+      "heat": 52
     },
     {
       "id": "google-news-sudan-seeks-direct-place-at-the-2030-world-cup-karlobag-eu",
@@ -29,6 +65,30 @@
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTWFmRlhpVGExbUx2ekdKbWNNY1pNN2ZXWmhTc05YcEM3WkJxT3RITE4zUGRydzEwdzJVakZsNkdmUktlamRXTlFPS2MtY2ZkNThxN1JIT0VYYVBheUdlTWN5cTg2ekdsUXpIMnRTLTZETktZWFB5dDRHWHg4OXpfZW1hdHl6SlhpbUotYWEzYk9WQ2NhcGNBcEVPUWEyU2ZtQmoyRkQ4OVdlY3YyQ3JCcjFPOC1GaVp2?oc=5",
       "publishedAt": "2026-12-19T10:30:47+00:00",
+      "heat": 52
+    },
+    {
+      "id": "google-news-brazil-warns-of-fifa-action-over-unpaid-aiff-dues-for-kolkata-friendly-news9live",
+      "title": "巴西警告国际足联对加尔各答友谊赛未支付 AIFF 会费采取行动 - News9live",
+      "summary": "巴西警告国际足联对加尔各答友谊赛未缴纳 AIFF 会费采取行动 News9live",
+      "originalTitle": "Brazil warns of FIFA action over unpaid AIFF dues for Kolkata friendly - News9live",
+      "originalSummary": "Brazil warns of FIFA action over unpaid AIFF dues for Kolkata friendly  News9live",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNF8wZFBlVk5MTW5sZ2tSY3FvamUxSHhDSmFkWWxEZ2lnaVppeDNWaThpOF9tZmh2bC1McVRnRG9KcXYtbXpfaU9IQVFYVWwtQjRsT1ZTaWN6bDJPS1lpcTQ5cjcwUnN1cS1ZM19hZHhYSklFZnRoOXUxWEc5X2ZTVTRZRl9zWG9qa3YwYWpDTGEzSFpDQktWczV0YjV3Z2FPY0RsYU5nTlQ3eElMdC0tdEg2MFNBc3VjR3M40gHAAUFVX3lxTE1xTHFFUEhHRHRlZjRydXNQTC1LXzJ5dTNSeFQ1c2JaY2VRbWZkUGI5ZXh6cXVNamlkM3JoVGdURVpLS19TSE83aFdoZ0xsNnBPR0JndWtxU2hMZGhvS1kxbU55RDZWSDltbFU2TTJfTGpnMWZhWHFob2ZabklvcUpFd0lFWFA5QjJLTnNxUlo0ZVJ2ZjBWUTBYRHhicmVZX3B3Uzl3NFJSeXFFZkdkLU1Oa3ZoTERXNTNKSFRaUnFsSA?oc=5",
+      "publishedAt": "2026-12-19T10:17:31+00:00",
+      "heat": 60
+    },
+    {
+      "id": "google-news-ragoo-yearwood-in-fifa-series-squad-mls-quartet-out-trinidad-guardian",
+      "title": "拉古、耶尔伍德入选 FIFA 系列阵容，美国职业足球大联盟四重奏出局 - 特立尼达卫报",
+      "summary": "Ragoo、Yearwood 入选 FIFA 系列阵容，MLS 四重奏出局 特立尼达卫报",
+      "originalTitle": "Ragoo, Yearwood in FIFA Series squad, MLS quartet out - Trinidad Guardian",
+      "originalSummary": "Ragoo, Yearwood in FIFA Series squad, MLS quartet out  Trinidad Guardian",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc2I5N3JGRmpCdzVDWFJtZTRpandfbTJOdmtEX2U5MkJSU1BFR3l6cVQ5UElOX1c4SHktTXBaXzNGc1ZvUHNUdDlaN0NCMnZDTVF4aklDa19kZXlwckU4blplSUJQNlFyYmdjMW9BWktwOUU2TXZvRi1tZF90T0hvVXBRcFpmaDZDUm94SjN5T2VoLVZ4aF8xUWdVSS1yQ0tzTHJjYmdkTm5pY2c?oc=5",
+      "publishedAt": "2026-12-19T10:10:04+00:00",
       "heat": 52
     },
     {
@@ -94,7 +154,7 @@
     {
       "id": "google-news-netflix-secures-u-s-world-cup-rights-for-2030-and-2034-조선일보",
       "title": "Netflix 获得美国 2030 年和 2034 年世界杯转播权 - 조선일보",
-      "summary": "Netflix 获得美国 2030 年和 2034 年世界杯转播权",
+      "summary": "Netflix 获得 2030 年和 2034 年美国世界杯转播权",
       "originalTitle": "Netflix Secures U.S. World Cup Rights for 2030 and 2034 - 조선일보",
       "originalSummary": "Netflix Secures U.S. World Cup Rights for 2030 and 2034  조선일보",
       "translation": "online",
@@ -113,6 +173,18 @@
       "source": "Google 新闻 中文",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbmx3TDVuQXNxYU9oNzhrY0NPazdqVm9GN3JjMjBab1VCbE9SNGNxbm9QaElrSFhlTDdkRmN6YTRTV2VUNld3ZDg0NWRHNklQWWNWSklzWFFEd2dOa2hud1h2VWFUaFUzd1hCa2FMVGRyLXNsZWU2d3FoMGN1T21kX0JnNlU0dndkTVVrMHd2NThHMUhReWJ4cW1Lc1JQS2s?oc=5",
       "publishedAt": "2026-12-19T05:55:28+00:00",
+      "heat": 52
+    },
+    {
+      "id": "google-news-new-italian-football-chief-galliani-reaffirms-support-for-diallo-s-fifa-presidency-bid-sportstar",
+      "title": "意大利新任足协主席加利亚尼重申支持迪亚洛竞选国际足联主席 - 体育明星",
+      "summary": "新任意大利足协主席加利亚尼重申支持迪亚洛竞选国际足联主席",
+      "originalTitle": "New Italian football chief Galliani reaffirms support for Diallo’s FIFA presidency bid - Sportstar",
+      "originalSummary": "New Italian football chief Galliani reaffirms support for Diallo’s FIFA presidency bid  Sportstar",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZWpkdVYwNF84NktiZlZjR0lFR3ZPRHJUNWxfOEpSRlJoa0p2NGtDTFN4d1RTWGlBMEp6bTdTWHM0Mnl1anRVdFNXaWJBZXN3NzBjWGZxdE1rSzl6Z19jX1JmaG9EcXN1SzlZS1pWSG1xVnIwVkxpclk1V0hiMFRuaUs0clVaSUhhTWJLZXZFaUkzRUhKVm1MUkJxdF9CajhKdUktY2lwSy01NFkyekFhMWNueC03WHVzMXc0T2hKV1hNS2lKT2gxeTU4TzdhQdIB1AFBVV95cUxOWUExMmpxRWZuT2dUa041TkFEQkxZN1d0U1g0N0JCb2JtaGY0UTVlWW1ZNXprMTZZc0lHdlFtdE9nWmN4ZEdOT1JDYkVjMFV2X3Z0QmdNNmdXbUlKbklFbjFHemZZeEQwbGNqQzZtVFFLcmhPZEtiNWFKR3VOZGoxT3RfQ2wyTEdHLXJyaG5fZEEzVkRiX3BoaVVVZHNHdUZQTnhHRlRXZ1FzRkdVRDJTMnB2YlByTWREZVdhcUhEOTFRYkNzMDVMWHpEdFNzckc5eVBySg?oc=5",
+      "publishedAt": "2026-12-19T05:36:04+00:00",
       "heat": 52
     },
     {
@@ -136,7 +208,7 @@
       "translation": "online",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JWGhlU1F5LWZ2UXJFRlBiSXNqYk9nTUJRendLcEFQa0dIYXV2UmpvS1JBbURybXhUUTUwX3VKTTJoZ1dTelpCOG1SU2NmNUI0Y3pHby1R?oc=5",
-      "publishedAt": "2026-12-19T04:30:00+00:00",
+      "publishedAt": "2026-12-19T04:37:47+00:00",
       "heat": 52
     },
     {
@@ -150,78 +222,6 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQUlDWlhtMEdZOW1QMUFPR01iTFphSUoyX0JKQ1hWS1lkOExyMU5EQVFaZW5CZ204NUZZX21WLWZZS0MySEdGdE1pcEJoUHM2UEZuVUNHNmFUQ2d1aGotaTFsRkpVSjdsX1UyNkRJYnRIZ2s3QzhuRmRxVGs4VGEyRVNQdXk5bWUwM1JneTMtODhmYlBTWUZtY3BR?oc=5",
       "publishedAt": "2026-12-19T04:29:42+00:00",
       "heat": 44
-    },
-    {
-      "id": "google-新闻-中文-非洲国家队以人道主义原因为由-请求国际足联给予特别豁免-允许其参加2030年世界杯-vietnam-vn",
-      "title": "非洲国家队以人道主义原因为由，请求国际足联给予特别豁免，允许其参加2030年世界杯。 - Vietnam.vn",
-      "summary": "非洲国家队以人道主义原因为由，请求国际足联给予特别豁免，允许其参加2030年世界杯。  Vietnam.vn",
-      "originalTitle": "非洲国家队以人道主义原因为由，请求国际足联给予特别豁免，允许其参加2030年世界杯。 - Vietnam.vn",
-      "originalSummary": "非洲国家队以人道主义原因为由，请求国际足联给予特别豁免，允许其参加2030年世界杯。  Vietnam.vn",
-      "translation": "source",
-      "source": "Google 新闻 中文",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQnZfR1dVdlBNNV9qWlFoLXp4MWNXLUUxdndHcDVUUThJanJJeVYxSFdMa3lNWjNCbkNydFdkbjNGR2xjbkk1bWNpbS1tZWdsWXBReVNPV0xPdFpCVGQ4M2NoVkpMZ1pyaWJWelBYelVRR3hjMzJleVZGbEhmSXItaUdtNjFDM3dJSlNPMF82TFhEVWZjQ1B0Xy1pM0VnR19mUUNF?oc=5",
-      "publishedAt": "2026-12-19T03:55:40+00:00",
-      "heat": 52
-    },
-    {
-      "id": "google-news-english-reds-into-world-cup-semis-manchester-united",
-      "title": "英格兰红军晋级世界杯半决赛——曼联",
-      "summary": "英格兰红军晋级世界杯半决赛 曼联",
-      "originalTitle": "English Reds into World Cup semis - Manchester United",
-      "originalSummary": "English Reds into World Cup semis  Manchester United",
-      "translation": "online",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSXNaZG1udldPaGFrcEItZ3pqVVd6cjlNaDJSd3drTUFTSl9jd2hYMTZ6c1dwdFNaRlE5QlJhWWt4TEQ1X2Y5bGktZTNzV1NkY1F5MDBGanBnRFpQQmF1Y1VCU2hiM2J5dTVtV2RqWmRmMnkydDFzSDZodlRYT1M2YU05RlowSy1pS0w4ZGthQjZrRWZzdDJudFI0SQ?oc=5",
-      "publishedAt": "2026-12-19T03:07:56+00:00",
-      "heat": 52
-    },
-    {
-      "id": "google-news-fifa-cancels-about-60-world-cup-tickets-mistakenly-issued-free-after-site-glitch-woai",
-      "title": "国际足联因网站故障取消了约60张错误免费发放的世界杯门票 - WOAI",
-      "summary": "网站故障后，国际足联取消了大约 60 张错误免费发放的世界杯门票 WOAI",
-      "originalTitle": "FIFA cancels about 60 World Cup tickets mistakenly issued free after site glitch - WOAI",
-      "originalSummary": "FIFA cancels about 60 World Cup tickets mistakenly issued free after site glitch  WOAI",
-      "translation": "online",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLTJvaG5TNmpORUFTcEZNMWpydVhIcXNKZjhVMmhXVXJsaDF1U3NqRkhpMzRBZ3lLWmhVcF9QQmhxTkRpRlpnbjVpejZrSjlKbGpqcGM3ZXRMcVJxUGN2c1I5a3dpRTdKSmFUSHQxWlZKd1VqQ1dfQUtIWjR5Y3l0cVB0M1lHZ0J1NDBnQU5vMHVfcmUyV01UaUN2eGtQM2ZUeVJWVkFaQmVpWHFtSnM2TktQSVNtVGQxd3JyS0VFdWhIOXRUOUlXeFVZWnBMUTlleGR3UEtMZ0NWZw?oc=5",
-      "publishedAt": "2026-12-19T02:27:04+00:00",
-      "heat": 60
-    },
-    {
-      "id": "google-news-kyong-ryong-pak-2026-matches-soccer-espn",
-      "title": "Kyong-Ryong Pak 2026 比赛 - 足球 - ESPN",
-      "summary": "Kyong-Ryong Pak 2026 比赛 - 足球 ESPN",
-      "originalTitle": "Kyong-Ryong Pak 2026 Matches - Soccer - ESPN",
-      "originalSummary": "Kyong-Ryong Pak 2026 Matches - Soccer  ESPN",
-      "translation": "online",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVERacUtjUkdHMnFuSjN6VXdFeTFBc2xuUnk4d0FXalotZ1RIc3VCNEc2elE5ckZiaWVKbVhSTFRpSjQ1Z0N1d3JpOUVBQjZaYXJRYWk5TlRBWVlHNEYxOUNJdHZ5UFhhUFZKZ0g3Rnh2TnQyc3pncDUtWFliZzhoYg?oc=5",
-      "publishedAt": "2026-12-19T01:38:07+00:00",
-      "heat": 44
-    },
-    {
-      "id": "google-news-why-is-mls-cup-2026-being-played-on-a-friday-how-to-watch-live-stream-start-time-newsbreak-local-news-alerts",
-      "title": "为什么 2026 年 MLS 杯在周五举行？如何观看、直播、开始时间 - NewsBreak：本地新闻和警报",
-      "summary": "为什么 2026 年 MLS 杯在周五举行？如何观看、直播、开始时间 NewsBreak：本地新闻和提醒",
-      "originalTitle": "Why is MLS Cup 2026 being played on a Friday? How to watch, live stream, start time - NewsBreak: Local News & Alerts",
-      "originalSummary": "Why is MLS Cup 2026 being played on a Friday? How to watch, live stream, start time  NewsBreak: Local News & Alerts",
-      "translation": "online",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYWM5Qlg0ODlTa01vRU9NZlhjTko3bHplLVpaclVkdUNheFQzMnB2QUlxWk9yUllxZmNzNlRqY29OU3I1Q082RndkRlU0RmR0alR6aU9sdDdabVJiNTh5d3F5ei1DajZnME5Da01YWWo2NlFUaTU4alZFaHpLdVZXWXBCMFNzbGRUZE0wNEU4UTZBYlhzUFQyRDNxUnJLamw1V2l2cFpYU1VlZDhPRFFfeE82WVU3NjNHbnZuRjE5QjRYSXJnSVJldkhIZXJmR3FGbS1vWW9pNUlfcmc?oc=5",
-      "publishedAt": "2026-12-19T01:12:55+00:00",
-      "heat": 52
-    },
-    {
-      "id": "google-news-why-is-mls-cup-2026-being-played-on-a-friday-how-to-watch-live-stream-start-time-the-big-lead",
-      "title": "为什么 2026 年 MLS 杯在周五举行？如何观看、直播、开始时间 - The Big Lead",
-      "summary": "为什么 2026 年 MLS 杯在周五举行？如何观看、直播、开始时间 The Big Lead",
-      "originalTitle": "Why is MLS Cup 2026 being played on a Friday? How to watch, live stream, start time - The Big Lead",
-      "originalSummary": "Why is MLS Cup 2026 being played on a Friday? How to watch, live stream, start time  The Big Lead",
-      "translation": "online",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTVlyWGtoTFRIbENxRHJNLU9QcEhWZG50dXgzTXJKVFlrMVVDSTZuM3hBbTRkV19LZ0pjQmh4LThZdFd5dFZRUW5nV1YwcUtEQVZnVGtKQ3ZKWEhUSEtKMXk4dGw4d3lPbWhPdG9BVmx0alBOYzJLUndKYmZCNW8tVWlB?oc=5",
-      "publishedAt": "2026-12-18T22:14:21+00:00",
-      "heat": 52
     }
   ]
 }
