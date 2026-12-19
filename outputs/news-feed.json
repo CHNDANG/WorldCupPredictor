@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:48:36.210026+00:00",
+  "updatedAt": "2026-12-19T21:02:34.678951+00:00",
   "provider": "Google News RSS + ESPN RSS",
   "sources": [
     "Google 新闻 中文",
@@ -7,6 +7,18 @@
     "ESPN 足球"
   ],
   "articles": [
+    {
+      "id": "google-news-no-beer-no-world-cup-laliga-chief-javier-tebas-calls-on-spain-to-lift-stadium-alcohol-ban-to-meet-2030-the-t",
+      "title": "没有啤酒，就没有世界杯：西甲主席哈维尔·特巴斯呼吁西班牙取消体育场禁酒令迎接2030年 - 印度时报",
+      "summary": "没有啤酒，就没有世界杯：西甲主席哈维尔·特巴斯呼吁西班牙取消体育场禁酒令，迎接 2030 年的到来",
+      "originalTitle": "No beer, no World Cup: LaLiga chief Javier Tebas calls on Spain to lift stadium alcohol ban to meet 2030 - The Times of India",
+      "originalSummary": "No beer, no World Cup: LaLiga chief Javier Tebas calls on Spain to lift stadium alcohol ban to meet 2030  The Times of India",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOLUZOeERqYmNNUmNTRzNmNGtaLWJKTVlLZEFpd0VCdXJDckdPM0U3dy01ZkJjU0laOGhBNzk1UTd3ZVhZSWtJYlA2V21MSnhqSVRYNm5HV1o3M2VnaWJNVklRUlRCeUg2WllYSG5mc0lQaXhkZUU4V0JYQ0h0Tm1pM2IwekZJUThfN3NRX0lxblRzVXV5ZktUSERyclRaSUdldTZqOFUwNHdaRFBzdWQ5MDZwMXZkaTE4aXBKbEVOUGx3VUoyM1UyUkE4Zmk2SFVLQ0dRamZTRDFLSko1aDBseWxhMi1LdV85cDgwZDB4YUl5bE1mQUc3bU9EdHhWLUN6elRsNjlRQ1RuYU5abE96SzZvZzJKUDYxUkZXQ205R0FBRk96ZUNyS00tcXpXX1VuUHo5eXhDajdXRVFRNkHSAb4CQVVfeXFMTi1GTnhEamJjTVJjU0czZjRrWi1iSk1ZS2RBaXdFQnVyQ3JHTzNFN3ctNWZCY1NJWjhoQTc5NVE3d2VYWUlrSWJQNldtTEp4aklUWDZuR1daNzNlZ2liTVZJUVJUQnlINlpZWEhuZnNJUGl4ZGVFOFdCWENIdE5taTNiMHpGSVE4XzdzUV9JcW5Uc1V1eWZLVEhEcnJUWklHZXU2ajhVMDR3WkRQc3VkOTA2cDF2ZGkxOGlwSmxFTlBsd1VKMjNVMlJBOGZpNkhVS0NHUWpmU0QxS0pKNWgwbHlsYTItS3VfOXA4MGQweGFJeWxNZkFHN21PRHR4Vi1DenpUbDY5UUNUbmFOWmxPeks2b2cySlA2MVJGV0NtOUdBQUZPemVDcktNLXF6V19VblB6OXl4Q2o3V0VRUTZB?oc=5",
+      "publishedAt": "2026-12-19T17:53:00+00:00",
+      "heat": 52
+    },
     {
       "id": "google-news-brazil-uruguay-eye-fifa-action-against-aiff-over-unpaid-dues-sportscape-magazine",
       "title": "巴西和乌拉圭关注国际足联针对 AIFF 未缴会费采取的行动 - Sportscape 杂志",
@@ -44,6 +56,30 @@
       "heat": 52
     },
     {
+      "id": "google-news-fifa-referee-assigned-to-first-league-fanat-az",
+      "title": "国际足联裁判分配给甲级联赛 - Fanat.az",
+      "summary": "FIFA 裁判分配给甲级联赛 Fanat.az",
+      "originalTitle": "FIFA referee assigned to First League - Fanat.az",
+      "originalSummary": "FIFA referee assigned to First League  Fanat.az",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhVEJrOVN5MWNjdjZmZzRLbnByS1NrbWRqbk5TQlNOS1RwNFVFbUxTbGdDSmRhY2ZGa21fWGpQUEtacEpzV1B3UzVMWlRGcDZzNWcyTVJUalU0TVRjQ25ja25wYjRxcDFDYW80UHNn?oc=5",
+      "publishedAt": "2026-12-19T12:03:11+00:00",
+      "heat": 52
+    },
+    {
+      "id": "google-news-bolivia-down-brazil-to-grab-world-cup-play-off-spot-new-age-bd",
+      "title": "玻利维亚击败巴西夺得世界杯附加赛席位 - New Age BD",
+      "summary": "玻利维亚击败巴西夺得世界杯附加赛席位 New Age BD",
+      "originalTitle": "Bolivia down Brazil to grab World Cup play-off spot - New Age BD",
+      "originalSummary": "Bolivia down Brazil to grab World Cup play-off spot  New Age BD",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HaGtOSnhIcGhNTElTRnI3aXJUV1JkbW1jRDdHak1sQmY5cGtLY1JTR0lWcWxPdGpMdTFJelN0bW9halVQcUZsLXFMcmx0OFBIdURGYm9jQlZxTzhpWUlqTQ?oc=5",
+      "publishedAt": "2026-12-19T11:52:00+00:00",
+      "heat": 52
+    },
+    {
       "id": "google-news-italy-to-face-northern-ireland-in-2026-world-cup-playoffs-new-age-bd",
       "title": "2026 年世界杯季后赛意大利队将迎战北爱尔兰 - New Age BD",
       "summary": "意大利将在 2026 年世界杯季后赛中迎战北爱尔兰 New Age BD",
@@ -56,6 +92,18 @@
       "heat": 52
     },
     {
+      "id": "google-news-2026-year-of-massive-setbacks-tiny-results-new-telegraph",
+      "title": "2026 年：遭遇巨大挫折、成效甚微的一年 - 新电讯报",
+      "summary": "2026 年：遭遇巨大挫折、成效甚微的一年 新电讯报",
+      "originalTitle": "2026: Year Of Massive Setbacks, Tiny Results - New Telegraph",
+      "originalSummary": "2026: Year Of Massive Setbacks, Tiny Results  New Telegraph",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IbjlOVUlwbGtkUXBFVnhzU0NQQUpTaElQbXBZSkdmWjN5M0FFSnl3ZjNObThyUTRYMnZ6NWNSeHl1ZkxYVVFmSzIyeE4zbnJnSjlKYjJKV1ZiNkh3aXhlSmxzS3h0ek11TjJjcjlha2JMQ1hCUXBiUlZ3?oc=5",
+      "publishedAt": "2026-12-19T11:03:07+00:00",
+      "heat": 44
+    },
+    {
       "id": "google-news-sudan-seeks-direct-place-at-the-2030-world-cup-karlobag-eu",
       "title": "苏丹寻求直接参加 2030 年世界杯 - KarloBag.eu",
       "summary": "苏丹寻求直接参加 2030 年世界杯 KarloBag.eu",
@@ -65,30 +113,6 @@
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTWFmRlhpVGExbUx2ekdKbWNNY1pNN2ZXWmhTc05YcEM3WkJxT3RITE4zUGRydzEwdzJVakZsNkdmUktlamRXTlFPS2MtY2ZkNThxN1JIT0VYYVBheUdlTWN5cTg2ekdsUXpIMnRTLTZETktZWFB5dDRHWHg4OXpfZW1hdHl6SlhpbUotYWEzYk9WQ2NhcGNBcEVPUWEyU2ZtQmoyRkQ4OVdlY3YyQ3JCcjFPOC1GaVp2?oc=5",
       "publishedAt": "2026-12-19T10:30:47+00:00",
-      "heat": 52
-    },
-    {
-      "id": "google-news-brazil-warns-of-fifa-action-over-unpaid-aiff-dues-for-kolkata-friendly-news9live",
-      "title": "巴西警告国际足联对加尔各答友谊赛未支付 AIFF 会费采取行动 - News9live",
-      "summary": "巴西警告国际足联对加尔各答友谊赛未缴纳 AIFF 会费采取行动 News9live",
-      "originalTitle": "Brazil warns of FIFA action over unpaid AIFF dues for Kolkata friendly - News9live",
-      "originalSummary": "Brazil warns of FIFA action over unpaid AIFF dues for Kolkata friendly  News9live",
-      "translation": "online",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNF8wZFBlVk5MTW5sZ2tSY3FvamUxSHhDSmFkWWxEZ2lnaVppeDNWaThpOF9tZmh2bC1McVRnRG9KcXYtbXpfaU9IQVFYVWwtQjRsT1ZTaWN6bDJPS1lpcTQ5cjcwUnN1cS1ZM19hZHhYSklFZnRoOXUxWEc5X2ZTVTRZRl9zWG9qa3YwYWpDTGEzSFpDQktWczV0YjV3Z2FPY0RsYU5nTlQ3eElMdC0tdEg2MFNBc3VjR3M40gHAAUFVX3lxTE1xTHFFUEhHRHRlZjRydXNQTC1LXzJ5dTNSeFQ1c2JaY2VRbWZkUGI5ZXh6cXVNamlkM3JoVGdURVpLS19TSE83aFdoZ0xsNnBPR0JndWtxU2hMZGhvS1kxbU55RDZWSDltbFU2TTJfTGpnMWZhWHFob2ZabklvcUpFd0lFWFA5QjJLTnNxUlo0ZVJ2ZjBWUTBYRHhicmVZX3B3Uzl3NFJSeXFFZkdkLU1Oa3ZoTERXNTNKSFRaUnFsSA?oc=5",
-      "publishedAt": "2026-12-19T10:17:31+00:00",
-      "heat": 60
-    },
-    {
-      "id": "google-news-ragoo-yearwood-in-fifa-series-squad-mls-quartet-out-trinidad-guardian",
-      "title": "拉古、耶尔伍德入选 FIFA 系列阵容，美国职业足球大联盟四重奏出局 - 特立尼达卫报",
-      "summary": "Ragoo、Yearwood 入选 FIFA 系列阵容，MLS 四重奏出局 特立尼达卫报",
-      "originalTitle": "Ragoo, Yearwood in FIFA Series squad, MLS quartet out - Trinidad Guardian",
-      "originalSummary": "Ragoo, Yearwood in FIFA Series squad, MLS quartet out  Trinidad Guardian",
-      "translation": "online",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc2I5N3JGRmpCdzVDWFJtZTRpandfbTJOdmtEX2U5MkJSU1BFR3l6cVQ5UElOX1c4SHktTXBaXzNGc1ZvUHNUdDlaN0NCMnZDTVF4aklDa19kZXlwckU4blplSUJQNlFyYmdjMW9BWktwOUU2TXZvRi1tZF90T0hvVXBRcFpmaDZDUm94SjN5T2VoLVZ4aF8xUWdVSS1yQ0tzTHJjYmdkTm5pY2c?oc=5",
-      "publishedAt": "2026-12-19T10:10:04+00:00",
       "heat": 52
     },
     {
@@ -140,6 +164,30 @@
       "heat": 52
     },
     {
+      "id": "google-news-jdt-ahead-of-ronaldo-s-al-nassr-in-club-world-cup-race-nst-online",
+      "title": "JDT 在世俱杯比赛中领先罗纳尔多的阿尔纳斯尔 - NST Online",
+      "summary": "JDT 在世俱杯比赛中领先罗纳尔多的阿尔纳斯尔 NST Online",
+      "originalTitle": "JDT ahead of Ronaldo's Al-Nassr in Club World Cup race - NST Online",
+      "originalSummary": "JDT ahead of Ronaldo's Al-Nassr in Club World Cup race  NST Online",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObVphSGhmeG5QWVBFbzN6Rk9meG0zWUEzM0pWVEt3SnVhWG5CbTlLQ0prWXpsSGYxZUNQcFJrU2pXcW5JVWVtWnFhUHp3Wk1lcVlIbURyN2JjeW90YTlXZDVYYXRrQ2JJRVFKcFFTRGRBa1RZVUEwZkNtanhlajlwTHUza2NYbTFObFlwRGx4ZHdLdGJ6eVh1M0lsQnJjc0lSQzFRUdIBqgFBVV95cUxPOGw1ZE9xR21BeG5ROWYwZVIxc3hmOG5RNTNCNXdMX2ROczNsa0luNFVMdzdLUnhwZGVEVU14Z3RCdS1HYzJxUWl0aFNMQnlVNUdYVUsyWi1EZ3YxM1NjVElGMGp6bjZycWJidWdiUXBMWGNuOFZuQkZQcEY0NTFuck5hemFCbHUtZFpWWl84YWx4RmxlWl9JSmZiWXB2aDVGZXFZYmlQM0Y5dw?oc=5",
+      "publishedAt": "2026-12-19T08:16:40+00:00",
+      "heat": 52
+    },
+    {
+      "id": "google-news-news-paramount-wbd-fifa-world-cup-nfl-and-more-sports-media-watch",
+      "title": "新闻：派拉蒙-WBD、FIFA 世界杯、NFL 等 - 体育媒体观察",
+      "summary": "新闻：派拉蒙-WBD、FIFA 世界杯、NFL 等体育媒体观看",
+      "originalTitle": "News: Paramount-WBD, FIFA World Cup, NFL and more - Sports Media Watch",
+      "originalSummary": "News: Paramount-WBD, FIFA World Cup, NFL and more  Sports Media Watch",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS1Q1VUVhOWVXbmpRaWFDOWg0U1dtNkozcjJ5WkJObUIwSDgzMDFWSTdrMk5oZHlwVkJ2Z0NHdzJFOTQwbUNvNWVGVGRrUTE3SkpoMTktSDZzXzA0MVVMZFlrZHBSOG43MlRyMmpjYzFFMy1IcjdnMFNESTAtbWhBTkFTOUNzVFRpUGdXNHB6V1lBdFk1R3VnVVlwdWlEbEF1clcxNjRoTQ?oc=5",
+      "publishedAt": "2026-12-19T08:04:15+00:00",
+      "heat": 60
+    },
+    {
       "id": "google-新闻-中文-2026世界杯足球赛-美国之音",
       "title": "2026世界杯足球赛 - 美国之音",
       "summary": "2026世界杯足球赛  美国之音",
@@ -152,6 +200,18 @@
       "heat": 52
     },
     {
+      "id": "google-news-champions-vancouver-whitecaps-bring-home-mls-cup-2026-title-mlssoccer-com",
+      "title": "冠军：温哥华白帽队夺得 2026 年美国职业足球大联盟杯冠军 - MLSsoccer.com",
+      "summary": "冠军：温哥华白帽队夺得 2026 年美国职业足球大联盟杯冠军 MLSsoccer.com",
+      "originalTitle": "CHAMPIONS: Vancouver Whitecaps bring home MLS Cup 2026 title - MLSsoccer.com",
+      "originalSummary": "CHAMPIONS: Vancouver Whitecaps bring home MLS Cup 2026 title  MLSsoccer.com",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd0Z2aXNaZjFlRXdQY0ZsLWJodnNCZ3FIRWlVeURLYVljOUlWSUxsNzZyS19QRUNKY3k5UlprZm1vUFhwbGFYZGVHaXlob0xYd2VPenk4OUtZUUQ5dHEtNXduQnRyWEZSUnN4NElOTWVLa05Ec0xMZFRUbFZJUkFtWHByNjJOYXNKN3hxWHhSMnB2TWJMWE5VZHpmMHNGbFhFb25mWFo3NA?oc=5",
+      "publishedAt": "2026-12-19T07:34:54+00:00",
+      "heat": 44
+    },
+    {
       "id": "google-news-netflix-secures-u-s-world-cup-rights-for-2030-and-2034-조선일보",
       "title": "Netflix 获得美国 2030 年和 2034 年世界杯转播权 - 조선일보",
       "summary": "Netflix 获得 2030 年和 2034 年美国世界杯转播权",
@@ -162,66 +222,6 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdG5JXzBlZ3F6Z1VZZDdYOWsxYUZWM1hsdzZhWW02RWdJbW1JU1I2alJvczZ6QVNrSzRKUDNNbTAtOVByel9KaklpWmhwelRfZjRXdDdYbldCRndKSmc5OVdFQWxVVWt2aU9ZVlZQa0pKUXVLRUJOeTJfcG5HcEUycE13RndaUQ?oc=5",
       "publishedAt": "2026-12-19T06:47:28+00:00",
       "heat": 52
-    },
-    {
-      "id": "google-新闻-中文-苏丹以人道主义原因为由-向国际足联申请2030年世界杯外卡参赛资格-vietnam-vn",
-      "title": "苏丹以人道主义原因为由，向国际足联申请2030年世界杯外卡参赛资格。 - Vietnam.vn",
-      "summary": "苏丹以人道主义原因为由，向国际足联申请2030年世界杯外卡参赛资格。  Vietnam.vn",
-      "originalTitle": "苏丹以人道主义原因为由，向国际足联申请2030年世界杯外卡参赛资格。 - Vietnam.vn",
-      "originalSummary": "苏丹以人道主义原因为由，向国际足联申请2030年世界杯外卡参赛资格。  Vietnam.vn",
-      "translation": "source",
-      "source": "Google 新闻 中文",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbmx3TDVuQXNxYU9oNzhrY0NPazdqVm9GN3JjMjBab1VCbE9SNGNxbm9QaElrSFhlTDdkRmN6YTRTV2VUNld3ZDg0NWRHNklQWWNWSklzWFFEd2dOa2hud1h2VWFUaFUzd1hCa2FMVGRyLXNsZWU2d3FoMGN1T21kX0JnNlU0dndkTVVrMHd2NThHMUhReWJ4cW1Lc1JQS2s?oc=5",
-      "publishedAt": "2026-12-19T05:55:28+00:00",
-      "heat": 52
-    },
-    {
-      "id": "google-news-new-italian-football-chief-galliani-reaffirms-support-for-diallo-s-fifa-presidency-bid-sportstar",
-      "title": "意大利新任足协主席加利亚尼重申支持迪亚洛竞选国际足联主席 - 体育明星",
-      "summary": "新任意大利足协主席加利亚尼重申支持迪亚洛竞选国际足联主席",
-      "originalTitle": "New Italian football chief Galliani reaffirms support for Diallo’s FIFA presidency bid - Sportstar",
-      "originalSummary": "New Italian football chief Galliani reaffirms support for Diallo’s FIFA presidency bid  Sportstar",
-      "translation": "online",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZWpkdVYwNF84NktiZlZjR0lFR3ZPRHJUNWxfOEpSRlJoa0p2NGtDTFN4d1RTWGlBMEp6bTdTWHM0Mnl1anRVdFNXaWJBZXN3NzBjWGZxdE1rSzl6Z19jX1JmaG9EcXN1SzlZS1pWSG1xVnIwVkxpclk1V0hiMFRuaUs0clVaSUhhTWJLZXZFaUkzRUhKVm1MUkJxdF9CajhKdUktY2lwSy01NFkyekFhMWNueC03WHVzMXc0T2hKV1hNS2lKT2gxeTU4TzdhQdIB1AFBVV95cUxOWUExMmpxRWZuT2dUa041TkFEQkxZN1d0U1g0N0JCb2JtaGY0UTVlWW1ZNXprMTZZc0lHdlFtdE9nWmN4ZEdOT1JDYkVjMFV2X3Z0QmdNNmdXbUlKbklFbjFHemZZeEQwbGNqQzZtVFFLcmhPZEtiNWFKR3VOZGoxT3RfQ2wyTEdHLXJyaG5fZEEzVkRiX3BoaVVVZHNHdUZQTnhHRlRXZ1FzRkdVRDJTMnB2YlByTWREZVdhcUhEOTFRYkNzMDVMWHpEdFNzckc5eVBySg?oc=5",
-      "publishedAt": "2026-12-19T05:36:04+00:00",
-      "heat": 52
-    },
-    {
-      "id": "google-news-why-f1-drivers-are-just-as-excited-as-everyone-else-about-the-start-of-the-2026-fifa-world-cup-formula-1",
-      "title": "为什么 F1 车手和其他人一样对 2026 年 FIFA 世界杯的开始感到兴奋 - 一级方程式赛车",
-      "summary": "为什么 F1 车手和其他人一样对 2026 年 FIFA 世界杯开赛感到兴奋",
-      "originalTitle": "Why F1 drivers are just as excited as everyone else about the start of the 2026 FIFA World Cup - Formula 1",
-      "originalSummary": "Why F1 drivers are just as excited as everyone else about the start of the 2026 FIFA World Cup  Formula 1",
-      "translation": "online",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPWEdkTXJjUDl6c2hIdzJHY1ZhU2FabFhyYlZsSUIzR3VxZEdRS0lscmUwNUJMZjlHZkhKMW40ZWtpZFJ6UEE4RjJlS3ZmSGhCSjVqdmpZTHQzM255bkdnQVFNSFowUjRHNk92ZlZqME83UjRJaVFIcDBfXzZhcjF4cm00ejNMUlpiS1RQSUpDemp4X3JiRHF5TmFMa2hQSDJGVVVDODh5R2Ytb2x2bDVpTTktWkpCb0Ffa2FtM1lPUUJLc2lLamlFUzNneks1cDVJaEhoXzQ0VVVLRFpGMWxOSEpCUnlvZWNQM244UVlJRzQ0OTFDbXZtZUROTUtUQ1dsOVRjLWJLby03N1plSFE?oc=5",
-      "publishedAt": "2026-12-19T04:47:38+00:00",
-      "heat": 60
-    },
-    {
-      "id": "google-news-new-perf-report-on-lessons-atlanta-kansas-city-and-philadelphia-learned-while-policing-the-2026-world-cup-po",
-      "title": "新的 PERF 报告介绍了亚特兰大、堪萨斯城和费城在 2026 年世界杯治安过程中吸取的教训 - 警察行政研究论坛 (PERF)",
-      "summary": "新的 PERF 报告介绍了亚特兰大、堪萨斯城和费城在 2026 年世界杯治安过程中吸取的教训 警察行政研究论坛 (PERF)",
-      "originalTitle": "New PERF report on lessons Atlanta, Kansas City, and Philadelphia learned while policing the 2026 World Cup - Police Executive Research Forum (PERF)",
-      "originalSummary": "New PERF report on lessons Atlanta, Kansas City, and Philadelphia learned while policing the 2026 World Cup  Police Executive Research Forum (PERF)",
-      "translation": "online",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JWGhlU1F5LWZ2UXJFRlBiSXNqYk9nTUJRendLcEFQa0dIYXV2UmpvS1JBbURybXhUUTUwX3VKTTJoZ1dTelpCOG1SU2NmNUI0Y3pHby1R?oc=5",
-      "publishedAt": "2026-12-19T04:37:47+00:00",
-      "heat": 52
-    },
-    {
-      "id": "google-news-2026-college-football-playoff-projection-bracket-the-athletic-the-new-york-times",
-      "title": "2026 年大学橄榄球季后赛投影支架 - The Athletic - 纽约时报",
-      "summary": "2026 年大学橄榄球季后赛投影支架 - The Athletic 纽约时报",
-      "originalTitle": "2026 College Football Playoff projection bracket - The Athletic - The New York Times",
-      "originalSummary": "2026 College Football Playoff projection bracket - The Athletic  The New York Times",
-      "translation": "online",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQUlDWlhtMEdZOW1QMUFPR01iTFphSUoyX0JKQ1hWS1lkOExyMU5EQVFaZW5CZ204NUZZX21WLWZZS0MySEdGdE1pcEJoUHM2UEZuVUNHNmFUQ2d1aGotaTFsRkpVSjdsX1UyNkRJYnRIZ2s3QzhuRmRxVGs4VGEyRVNQdXk5bWUwM1JneTMtODhmYlBTWUZtY3BR?oc=5",
-      "publishedAt": "2026-12-19T04:29:42+00:00",
-      "heat": 44
     }
   ]
 }
