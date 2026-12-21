@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:46:54.761608+00:00",
+  "updatedAt": "2026-12-21T04:53:37.469730+00:00",
   "provider": "Google News RSS + ESPN RSS",
   "sources": [
     "Google 新闻 中文",
@@ -7,6 +7,66 @@
     "ESPN 足球"
   ],
   "articles": [
+    {
+      "id": "google-news-year-in-review-fifa-world-cup-2026-the-afc",
+      "title": "年度回顾 - FIFA 世界杯 2026 - 亚足联",
+      "summary": "年度回顾 - 2026 年 FIFA 世界杯 亚足联",
+      "originalTitle": "Year in Review - FIFA World Cup 2026 - The AFC",
+      "originalSummary": "Year in Review - FIFA World Cup 2026  The AFC",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObTY1R1hFNWR2cFZtUnRkakFJWDJqNk5vT1hodVFpWVk4Wk45Nm0xMG0zUERwbzVzc0t4NnZqT2x0Tk1YVmxCU0diN3dNaVFuWGQyU3BlZy1ZVG1KcHZWVWdyZ2wzMlozS21DNTRrMXZIYkNvNnI2SHY2Nkl1bE1YZXQ0eVVNeTd6bGpiX3ZXOENTcnlwTElscGV1Yw?oc=5",
+      "publishedAt": "2026-12-21T03:07:28+00:00",
+      "heat": 60
+    },
+    {
+      "id": "google-news-football-year-ender-2026-arsenal-spain-stage-comeback-of-ages-psg-re-assert-european-class-but-donald-trumps",
+      "title": "2026 年足球年终赛 |西班牙阿森纳重返欧洲舞台：巴黎圣日耳曼重夺欧战资格；但唐纳德在这场美丽的比赛中“击败”了他们所有人 - 德干先驱报",
+      "summary": "2026 年足球年终赛 |西班牙阿森纳重返欧洲舞台：巴黎圣日耳曼重夺欧战资格；但唐纳德在美丽的比赛《德干先驱报》中“击败”了他们所有人",
+      "originalTitle": "Football year-ender 2026 | Arsenal, Spain stage comeback of ages: PSG re-assert European class; but Donald 'Trumps' them all in the Beautiful Game - Deccan Herald",
+      "originalSummary": "Football year-ender 2026 | Arsenal, Spain stage comeback of ages: PSG re-assert European class; but Donald 'Trumps' them all in the Beautiful Game  Deccan Herald",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPc2xoYjJsSUNGMEZHQV80T0hRNVBqU3QzRUc0SHRuRE8zQUFCX3J6TDdiZnVNMW1ncm9fd05ScnVWVjVsanpFd0p0Q3ZuZElsU05oSU1HN1U0TVJoU05OV004dDJEdm5meHAxU0k0empFTFRkYVRVTWpvVVpOak91dkwxNHFIalJnTW5SR1RSU2JXRmUyaDBxNGNzUjdWZjJ2Zzl2Zng1b2lVN0NJR0tVcGgtUXdJNHJpZEljaGExQWF4eTNyN3haVEhrcGNsbzVtSDExSXpWLU1iblRCTmRKZk1lRDZ5eHFSaXRaMmVUWFV5X0g4YXFVenB3M1RYWHJGWFdwNnZnVDNGVE1Wa1loQ1hHMzNRY3VoQUhidg?oc=5",
+      "publishedAt": "2026-12-21T02:00:00+00:00",
+      "heat": 44
+    },
+    {
+      "id": "google-news-premium-trust-bank-rewards-flamingos-with-n3m-each-following-fifa-u-17-world-cup-triumph-thisdaylive",
+      "title": "FIFA U-17 世界杯胜利后，Premium Trust Bank 向每只火烈鸟奖励 N3m - THISDAYLIVE",
+      "summary": "FIFA U-17 世界杯胜利后，Premium Trust Bank 向每只火烈鸟奖励 N3m",
+      "originalTitle": "Premium Trust Bank Rewards Flamingos With N3m Each Following FIFA U-17 World Cup Triumph - THISDAYLIVE",
+      "originalSummary": "Premium Trust Bank Rewards Flamingos With N3m Each Following FIFA U-17 World Cup Triumph  THISDAYLIVE",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNT08xcWZ2NTJQRGtOUlV0c3YzZm1wMDBYc1JhUmFlZWJJelNvM2d5dTZGcTUzVEJVUWZSNDF2LU5tS25qbnRIMi1TREtQUjBtbkpSeFlSM2ItUXMwajg3VzhnVUIzN01INS0wcFE0X0dhODBqaHpjQnFwZ2RfVDVWRFVZOEtnRkVTUVBhN2xhYjBycVhZZzdGSV80bmk4ODJ3ejBHbk9ZRUFoNDV4S3N1bU9YX2gxLW9OdWhrVzVmRkVQU2Njb1Br?oc=5",
+      "publishedAt": "2026-12-21T01:26:22+00:00",
+      "heat": 68
+    },
+    {
+      "id": "google-news-yearender-chinese-football-makes-strides-in-2026-but-challenges-remain-global-times",
+      "title": "Yearender：2026年中国足球取得长足进步，但挑战依然存在--《环球时报》",
+      "summary": "Yearender：2026年中国足球取得长足进步，但挑战依然存在_环球时报",
+      "originalTitle": "Yearender: Chinese football makes strides in 2026, but challenges remain - Global Times",
+      "originalSummary": "Yearender: Chinese football makes strides in 2026, but challenges remain  Global Times",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwYjZjOHZLOXJrTDBGOUhER2dvbTFUektVazhJMHdjQ3dQM3pUalBuSk1qMlFTSmIwUFdYNzBSWmZhTC1NbWpDRFFmS1o3LXFobndJUnpIeFIyZzRSenpWbEp3?oc=5",
+      "publishedAt": "2026-12-21T01:22:00+00:00",
+      "heat": 44
+    },
+    {
+      "id": "google-news-2026-in-ten-numbers-www-businessofsportsafrica-com",
+      "title": "2026 年十个数字 - www.businessofsportsafrica.com",
+      "summary": "2026 年十个数字 www.businessofsportsafrica.com",
+      "originalTitle": "2026 in Ten Numbers - www.businessofsportsafrica.com",
+      "originalSummary": "2026 in Ten Numbers  www.businessofsportsafrica.com",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHZXFNd3pxNlplTXBzVWVZWjdISXladDlFUXRtaTFJUWJJdEdNdS1oeXktend3eXNObHA5b1d3a2xqUmdGc21pTDdxU3lDQ19aMFh5RE96c3FNQzFScVJMb2VicjloSDNEcFNEMUNpd2Noa0lYQjRFbnk2bUxvRmM?oc=5",
+      "publishedAt": "2026-12-21T00:24:20+00:00",
+      "heat": 44
+    },
     {
       "id": "google-news-um-ji-sung-s-shining-2026-world-cup-and-asian-games-success-plus-rewards-at-swansea-뉴스1",
       "title": "严智星的闪耀2026：世界杯和亚运会的成功，以及斯旺西的奖励 - 뉴스1",
@@ -18,18 +78,6 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GY0xVZ25BSVk2VXRNLV82QXVHTFJVamVWOS1kT2J3MnR0VUcwNzNTd3RXWWoxcWtRMGZ0YTlIbmh0cExRRm9uNWM2SXlXM25WUnpv?oc=5",
       "publishedAt": "2026-12-20T23:19:03+00:00",
       "heat": 52
-    },
-    {
-      "id": "google-news-the-8-stories-that-defined-news-in-2026-in-north-texas-wfaa",
-      "title": "定义 2026 年北德克萨斯州新闻的 8 个故事 - WFAA",
-      "summary": "定义 2026 年北德克萨斯新闻的 8 个故事 WFAA",
-      "originalTitle": "The 8 stories that defined news in 2026 in North Texas - WFAA",
-      "originalSummary": "The 8 stories that defined news in 2026 in North Texas  WFAA",
-      "translation": "online",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObHMzQmRTbVVoRzlrSnR6cVlEdTdqX1RqeUxyczZRZC1yOTc2Ni1menA0SFR3dGpsTXpYSUdxbkdjNDBncHN3RDMwTjZFWjBJMzVFMVB2S045VTQzd3JTdXk0bDdKMWxfdjZCWWhIdnZYZjZBMFpUaWJDOHl4c2NpODBDcUlmNmJOU2lsVmtQZXplWXBORVBscE9Vd1A2X1Z4NHBRdFZqempXYVg2WTY4V3NIUDhkcVZYRnROSEJLSUNCQVUybGN3?oc=5",
-      "publishedAt": "2026-12-20T22:37:01+00:00",
-      "heat": 44
     },
     {
       "id": "google-news-fifa-world-cup-where-to-watch-in-san-antonio-woai",
@@ -52,7 +100,7 @@
       "translation": "online",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUnk0VEVCNVFQWWtNRU15RV8yUjBma2E0bFNRS1IxNWNRS2tRZ25LcFVsZW1rR2duSkVXT3dKT0tWQnMyaTNiSEptNzYxUVhLNTN4bzlPeDlqdC1pTVhNbG5lVVdJaFozR3Rsb3M1dEVhNk91QlBSYVgxblN3SWVNV2c5NWVMN00tVVlZRGVLRTFmWjNwUWtrS2VLMVBpcGdM?oc=5",
-      "publishedAt": "2026-12-20T20:29:42+00:00",
+      "publishedAt": "2026-12-20T20:36:34+00:00",
       "heat": 44
     },
     {
@@ -65,18 +113,6 @@
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ05USWRPdjBURWN4cmtHUkxYR1pIcFI3U2dnSnVuanRBRXo3WTRPT1RSTEMtd2pJWGh1eGhGbTBQa0p4SFJvM3pzalMxRVVIc2tmS19xUzNxSzFFWW1pYTZVZ3FldzlsVlF0TWphOVJpeHhyT2FOVU96bTFLLV9pdHF2MHc3MnlqTzZDNnQxMA?oc=5",
       "publishedAt": "2026-12-20T20:04:52+00:00",
-      "heat": 60
-    },
-    {
-      "id": "google-news-eldik-bank-is-a-partner-of-the-2026-fifa-world-cup-broadcast-on-ukmush-tv-элдик-банк",
-      "title": "Eldik 银行是 Ukmush TV 2026 年 FIFA 世界杯转播合作伙伴 - Элдик Банк",
-      "summary": "Eldik 银行是 Ukmush TV 2026 年 FIFA 世界杯转播合作伙伴",
-      "originalTitle": "Eldik Bank is a Partner of the 2026 FIFA World Cup Broadcast on Ukmush TV - Элдик Банк",
-      "originalSummary": "Eldik Bank is a Partner of the 2026 FIFA World Cup Broadcast on Ukmush TV  Элдик Банк",
-      "translation": "online",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONjY3RTJvZVVsVVZnZDlWbHBaekxJSTk5NGhoR3lFTFlNN3JoRUFYcVFuZUpXMGV2bzRpNG1CR09UNWEzUVA0VUd6YVZ3d3JpbUJ3eXEwNURtcDZIZmp0RkJ0aF9IWExLWG9DbGdNUGRhZmlsVEk2NG1kaTgxNlN4TmI1UDR5UlgxYUhodFNGUWdyYTJfbi1Fa180cmVUSlhyS0Q3RDJ2VFptbHd5NW85MUNETWFoTnRoTGNMa0tZT3NZVEE?oc=5",
-      "publishedAt": "2026-12-20T19:18:27+00:00",
       "heat": 60
     },
     {
@@ -116,6 +152,30 @@
       "heat": 44
     },
     {
+      "id": "google-news-praful-patel-highlights-india-s-2036-olympic-bid-fifa-world-cup-hosting-ambitions-videos-hindustan-times",
+      "title": "Praful Patel 强调印度申办 2036 年奥运会和 FIFA 世界杯的雄心视频 - 印度斯坦时报",
+      "summary": "Praful Patel 强调印度申办 2036 年奥运会和 FIFA 世界杯的雄心视频 印度斯坦时报",
+      "originalTitle": "Praful Patel Highlights India's 2036 Olympic Bid & FIFA World Cup Hosting Ambitions | Videos - Hindustan Times",
+      "originalSummary": "Praful Patel Highlights India's 2036 Olympic Bid & FIFA World Cup Hosting Ambitions | Videos  Hindustan Times",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQT3ZTUGE1N0hvYlZCVGoyQTZuVGRCYVcxamVTd184V1JyRk5Bdmp1Zl92Y3pLcmFqa052d0xUenB5T2VoVktMUTA3YlFxR3NXSHBPSkNPamloVG1HSmI4U0sxY2VubVAtS2NTNC1URWV1bWNFRzhZNHA3NkJJSEpUMmNxV1FyT2FMbGtpUzNIcmpQaDQtcDZEdmpiTnV1ejQ3YkZ3cWRQQTZIRzRid3pHekswakVPTzV6VmpxR1JJUFRnSTdOcFNfU2ZtNUJsOUduNk81WVJ30gHbAUFVX3lxTE8xeE83bmpnY0lJMV9ySi1fNHhJd3RnYnJyeUF6dVl0VTM4ZTdGaEZzUTlLZXhTVHlYRDhYSWdPOGRwWnpNcEdrSC10cmZ2cUVSV2FlVmZiNDJIY1NZd0tXbUVtakZDT3VlWlZBZW4zbGNrVS1haVNJb3VtcTZDdk12VkdRTXJwSnRzREltcDkxQW5NM3RYM3gwUkNXQjBiYUlfMUowaVZRTGw5M0hvcUI2TUFnY1AzREpSMS1kT1BIMFdkV0pRX0ZDeGh5OGtOUjlGNW1JREZQOHA4dw?oc=5",
+      "publishedAt": "2026-12-20T17:14:42+00:00",
+      "heat": 60
+    },
+    {
+      "id": "google-news-fifa-world-cup-celebrates-mbappe-on-28th-birthday-tvc-news",
+      "title": "FIFA 世界杯庆祝姆巴佩 28 岁生日 - TVC 新闻",
+      "summary": "FIFA 世界杯庆祝姆巴佩 28 岁生日 TVC 新闻",
+      "originalTitle": "FIFA World Cup Celebrates Mbappe on 28th Birthday - TVC News",
+      "originalSummary": "FIFA World Cup Celebrates Mbappe on 28th Birthday  TVC News",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fRjZubUFfRE14QU85N1E1X0NLRVo5WTdqZmZPYnBVRXFLWFNYcXBRbmIyd0s5N1hHOFhWY3dQRG9kUktEd3RHc1YyM1lvRDY1Z3l5UXpQY202ZXUyOGxhSlVhWEFZX1BzYndJemlGbmFYNnVvUnBvY2xMWlduQQ?oc=5",
+      "publishedAt": "2026-12-20T17:12:00+00:00",
+      "heat": 60
+    },
+    {
       "id": "google-新闻-中文-fifa否决2030世界杯扩军至64队-韩媒狠酸中国没希望了-澳洲",
       "title": "FIFA否决2030世界杯扩军至64队 韩媒狠酸中国没希望了！ - 澳洲",
       "summary": "FIFA否决2030世界杯扩军至64队 韩媒狠酸中国没希望了！  澳洲",
@@ -152,76 +212,16 @@
       "heat": 60
     },
     {
-      "id": "google-news-mali-senegal-set-up-all-west-african-quarter-final-at-fifa-u-17-world-cup-leadership-newspapers",
-      "title": "马里和塞内加尔在 FIFA U-17 世界杯上进入西非四分之一决赛 - LEADERSHIP Newspapers",
-      "summary": "马里和塞内加尔在 FIFA U-17 世界杯上进入西非四分之一决赛",
-      "originalTitle": "Mali, Senegal Set Up All-West African Quarter-Final At FIFA U-17 World Cup - LEADERSHIP Newspapers",
-      "originalSummary": "Mali, Senegal Set Up All-West African Quarter-Final At FIFA U-17 World Cup  LEADERSHIP Newspapers",
+      "id": "google-news-fifa-world-cup-2030-slot-allocation-and-play-off-format-confirmed-asean-football-federation",
+      "title": "FIFA 2030 世界杯™ 名额分配和附加赛格式已确定 - 东盟足球联合会",
+      "summary": "FIFA 2030 世界杯™ 名额分配和附加赛格式已确认 东盟足球联合会",
+      "originalTitle": "FIFA World Cup 2030™ slot allocation and play-off format confirmed - ASEAN Football Federation",
+      "originalSummary": "FIFA World Cup 2030™ slot allocation and play-off format confirmed  ASEAN Football Federation",
       "translation": "online",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNenFoT3BrVDVHejAzemUzdU5hWTBBQkVyX0d4eUoxeDV5WV8wVW9oN3dlMXJwLXROT0ktLTJrVFdtd0lkaE8xZjJ4dGZ1MXZTQUlrWjVfdWE2bVdZMS1SVGduQ0dKSTdwZE94MVQ0TlF2YkJEeG9tT3Z6NnlMQUlXNGdBQXJsY3F2ZlFPZGRDMERYbjMzV0VjeHJNM3A?oc=5",
-      "publishedAt": "2026-12-20T15:10:29+00:00",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNREFmM3V5Y3c0WVRuaVl5SUNvMkxRLVNQNW45bnAybmFwZFlRekVrazljV2l2YWtrWFp5TXd2b09hZ0h0QkVwVGxXaVNvelVCdU5nRkN3TS1WRlRGeURiNzg4MnVvNGQxNWRqLWluR0h1NS1rdlVfclY3UFROZ0pfb3NCeHBod0VlckJVRk9qdTZzZVlyQWpZcngxc1VkaEhX?oc=5",
+      "publishedAt": "2026-12-20T15:21:24+00:00",
       "heat": 60
-    },
-    {
-      "id": "google-news-he-s-one-of-the-world-cup-s-all-time-greats-why-is-kylian-mbappé-so-unloved-tovima-com",
-      "title": "他是世界杯史上最伟大的球员之一。为什么基利安·姆巴佩如此不受欢迎？ - tovima.com",
-      "summary": "他是世界杯史上最伟大的球员之一。为什么基利安·姆巴佩如此不受欢迎？  托维玛网",
-      "originalTitle": "He’s One of the World Cup’s All-Time Greats. Why Is Kylian Mbappé So Unloved? - tovima.com",
-      "originalSummary": "He’s One of the World Cup’s All-Time Greats. Why Is Kylian Mbappé So Unloved?  tovima.com",
-      "translation": "online",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQWdYSDRuNDZzajVXbUZkSFYtbFRMTVVYbnJoTzhWMXlfMEw5S3l0MEJLYUdtLVc1di1Od214eXV5T2U5M1BwUWFHRlRBRVgxS2N6Y045Uk9RUnVEUXNfMUl1Q1JwYmVJaUY2UjU0dFRXQ2dtVy1nRVZSNmJESTV2RUZpb2FHUVZrRTVBa015SGI3M3dteE9CcG0wM1BBR0FaaVB30gGoAUFVX3lxTE5McWpKS1hySldQOHpRaW5oOU54SVo5UG1KMTd6TjJLaUtPU0Y1TWdvbEttYTd5ZnAycEdZLUMwRXMtZF95eEpqY3c3T0t2NWoxclMwbEZNWEdNTW9HelNSYlFGSzRTR2hjc25lWjVsX1hneVMwdy1OOFdTVDdoT3NVdHRVSE9FQVFRWFI3X1ZXT2J2UUtzMWt5WUV1b2prdG1XbXh0M1FuZg?oc=5",
-      "publishedAt": "2026-12-20T15:01:01+00:00",
-      "heat": 52
-    },
-    {
-      "id": "google-news-flamingos-world-cup-winning-coach-busari-takes-charge-of-remo-stars-ladies-leadership-newspapers",
-      "title": "火烈鸟世界杯冠军教练布萨里执教雷莫明星女队 - 领导报纸",
-      "summary": "火烈鸟世界杯冠军教练布萨里执掌雷莫明星女子队 领导力报纸",
-      "originalTitle": "Flamingos’ World Cup-Winning Coach Busari Takes Charge Of Remo Stars Ladies - LEADERSHIP Newspapers",
-      "originalSummary": "Flamingos’ World Cup-Winning Coach Busari Takes Charge Of Remo Stars Ladies  LEADERSHIP Newspapers",
-      "translation": "online",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOFg4QW9MVS1FQm5xSlE5Q2s5ZUtpX1VvTHJZQXk5VVhWT3lKck5ZN2lXMWdQeWxiX01aVE9RSUdGdWY5RU1CRTFxVlFlc0l4ajNHY3dDWm1SalJSUEg0LXdrUGlKR3c0dmRQUlB2M2h2SDBmRkM1cFFCYkNfMVhNckFxMWlRUGg4QlhzLWtZaHVrb0d6ZjdNWW1uNjNydw?oc=5",
-      "publishedAt": "2026-12-20T14:40:02+00:00",
-      "heat": 52
-    },
-    {
-      "id": "google-news-11-inspiring-indian-women-of-2026-from-sheetal-devi-s-asian-para-games-golds-to-protecting-forests-the-bette",
-      "title": "2026 年 11 位鼓舞印度女性的人物：从希塔尔·黛维 (Sheetal Devi) 的亚洲残疾人运动会金牌到保护森林 - The Better India",
-      "summary": "2026 年 11 位鼓舞印度女性的人物：从希塔尔·黛维 (Sheetal Devi) 的亚洲残疾人运动会金牌到保护森林，让印度变得更好",
-      "originalTitle": "11 Inspiring Indian Women of 2026: From Sheetal Devi’s Asian Para Games Golds to Protecting Forests - The Better India",
-      "originalSummary": "11 Inspiring Indian Women of 2026: From Sheetal Devi’s Asian Para Games Golds to Protecting Forests  The Better India",
-      "translation": "online",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdVVQVGdNZDV6OXRKeHRaOTk4aXhDeWlOWWU0TW42YkF3ZDdFM3hFc3dVeUp2dWFEUFN5d0pienktMEhoUG4xbDNQMmQ3eEcyYlJsVUpMWHN4Ym10RHZyaFdPaS02V3E2ZGdmTTVheEYycEZBd09SbmM5cjUzeXRUR19n0gGHAUFVX3lxTE5NYmFzaDhmbzZ3TUsxdWpMY1NOU3ZRTm1FS3lqWU9XVXVXdDI5M0RnVVl0RkxXY2pOVWo4T2JydjRVN2xURzRwcThScnFZamxHa1liQjgzNmRqaDFCQjRRZW1kVkhVb3doZUVmRm00V3FrVkRES0dWVWVtWW8xUTFOUUNjV0ZUUQ?oc=5",
-      "publishedAt": "2026-12-20T13:30:37+00:00",
-      "heat": 44
-    },
-    {
-      "id": "google-news-netflix-wins-rights-to-the-2030-and-2034-fifa-world-cups-in-the-us-for-up-to-us-4-billion-colombiaone-com",
-      "title": "Netflix 以高达 40 亿美元的价格赢得 2030 年和 2034 年 FIFA 世界杯美国转播权 - ColumbiaOne.com",
-      "summary": "Netflix 以高达 40 亿美元的价格赢得了 2030 年和 2034 年 FIFA 世界杯的美国转播权 ColombiaOne.com",
-      "originalTitle": "Netflix Wins Rights to the 2030 and 2034 FIFA World Cups in the US for Up to US$4 Billion - ColombiaOne.com",
-      "originalSummary": "Netflix Wins Rights to the 2030 and 2034 FIFA World Cups in the US for Up to US$4 Billion  ColombiaOne.com",
-      "translation": "online",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNUYwR29LT1IyR1RlVVVlYXdlLXNiR2xxLTVRc0d0eXZFSkJkcVlxOXRpeU14X0R6d1VCVVdDMUQ2bVhKRU9TWXN4MjdFSHJLZDJxZWVYVzhQT0hLWEx0dmhieFdDMU1NdHhkazZyU044SHVzQmowUzZZdkp4VzVPS0xlTDB0d3pqMTNNSW10UW8wd0YzM1JwRDBrcFN5YlVjck5Pa0x5M2l6dWxkT2RlTmtoNmlxWXByLTNCRjRoUWZVQQ?oc=5",
-      "publishedAt": "2026-12-20T13:00:00+00:00",
-      "heat": 60
-    },
-    {
-      "id": "google-news-aiff-faces-rs-51-8-crore-dues-to-seek-fifa-govt-support-praful-patel-the-indian-express",
-      "title": "AIFF 面临 5.18 亿卢比的会费，以寻求国际足联和政府的支持：Praful Patel - 印度快报",
-      "summary": "AIFF 面临 5.18 亿卢比的会费，以寻求国际足联和政府的支持：Praful Patel 印度快报",
-      "originalTitle": "AIFF faces Rs 51.8 crore dues, to seek FIFA & govt support: Praful Patel - The Indian Express",
-      "originalSummary": "AIFF faces Rs 51.8 crore dues, to seek FIFA & govt support: Praful Patel  The Indian Express",
-      "translation": "online",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbWJlX0tXU2NWNTVmZnZzX1Z6UmpSUElySE9EeXRzUEJRSjE2VHJTZW5pTUc3cjc5Ynk1VnNRXzFmcnpUaVFBcUpEZXRYM3FESU9JWUoyWl9HamhZTTlIenMzOTEydVpZVEtjYXBoODRPdVVQNzJXYXRXRTVUNFVTWkVUNkxQXzRBN3FVSUE0aDhJZl9lakF2RGx5LTloTzFSLWRVZnZwSWJFUDBMZ1lHenNZb09SVV9ZbmfSAcABQVVfeXFMT0xqYmJHVjBpOFNBaHVIcDQtZGxfa1A0MXpXd3V3Yy16b1N0cEZCRndhOGdxYXNuSEZiYW9sWm93QW5YNGJnWkZYSXdfcFNaZ0tBOTRZSEJfQ3M4Y2dSWDQ5QnpiSjJVR29aY2xmVUY4MG1oMURXSmN6dzUyV3U0R0JhcnNQUkhFVjc1WE9xdUpma09hRW95SjlhRW9mbTdpb1h0Y25wWXRXVmFqdERVSHNtUjRjTDVkR0hUS0h0MXho?oc=5",
-      "publishedAt": "2026-12-20T12:57:54+00:00",
-      "heat": 52
     }
   ]
 }
