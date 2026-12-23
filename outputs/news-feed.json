@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:47:37.273738+00:00",
+  "updatedAt": "2026-12-23T22:43:42.071865+00:00",
   "provider": "Google News RSS + ESPN RSS",
   "sources": [
     "Google 新闻 中文",
@@ -7,6 +7,42 @@
     "ESPN 足球"
   ],
   "articles": [
+    {
+      "id": "google-新闻-中文-越南国家队在2030年世界杯预选赛中面临的任务是避免进入-死亡之组-vietnam-vn",
+      "title": "越南国家队在2030年世界杯预选赛中面临的任务是避免进入“死亡之组”。 - Vietnam.vn",
+      "summary": "越南国家队在2030年世界杯预选赛中面临的任务是避免进入“死亡之组”。  Vietnam.vn",
+      "originalTitle": "越南国家队在2030年世界杯预选赛中面临的任务是避免进入“死亡之组”。 - Vietnam.vn",
+      "originalSummary": "越南国家队在2030年世界杯预选赛中面临的任务是避免进入“死亡之组”。  Vietnam.vn",
+      "translation": "source",
+      "source": "Google 新闻 中文",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOejd4a1c4OHVKVmFqazBWaG1OZ1RaVVZNZmNtXzJlaDdyaF96cTFOaWY1aGo4cE1jNWFEaTBOcnlJQkhFd3BFRmxEdFlsQWVYTENVTVpLdFZFeTVPRF9YcXBfQUloNU5zT1BoMUJTVm9SbkNfdG1RcFFfRTNHNmxrSkdzRnBsUGxOMkpfLW1XNnZSZ3FzLWtUQVJ4VzE5eGc?oc=5",
+      "publishedAt": "2026-12-23T20:27:55+00:00",
+      "heat": 52
+    },
+    {
+      "id": "google-news-the-georgia-straight-s-top-10-most-read-stories-of-2026-fifa-ken-sim-and-bruno-mars-the-georgia-straight",
+      "title": "《Georgia Straight》2026 年阅读量最高的 10 个故事：《FIFA》、Ken Sim 和 Bruno Mars - The Georgia Straight",
+      "summary": "The Georgia Straight 2026 年阅读量最高的 10 个故事：《FIFA》、Ken Sim 和 Bruno Mars",
+      "originalTitle": "The Georgia Straight’s top 10 most-read stories of 2026: FIFA, Ken Sim, and Bruno Mars - The Georgia Straight",
+      "originalSummary": "The Georgia Straight’s top 10 most-read stories of 2026: FIFA, Ken Sim, and Bruno Mars  The Georgia Straight",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd0pETkZqVHFRbnlfS29nXzNqbGVScTdreG5KYi15dXhaa1dnZENReUNRelF1VjhGV3FscFNpNHlxd1lNN2xpa21TMXgteFRqWkYtcnI0RlVOMklfRUx6a2NPdWNNdEo2STJPMVpvOUhRN1NTNGtiSTNTcS1ocHhWeTZ4Uk85eDJqNWN6RWp6a2pKRzBFLUN4eVQ5eU1SOXRGMUtXeVNGeWw4eEtLOU1MeDlJZ3Y3eXc?oc=5",
+      "publishedAt": "2026-12-23T18:54:50+00:00",
+      "heat": 52
+    },
+    {
+      "id": "google-news-21-world-cup-memes-keeping-you-hyped-while-you-wait-to-see-your-favorite-team-yahoo-news-singapore",
+      "title": "21 个世界杯迷因让您在等待观看自己喜欢的球队时兴奋不已 - 雅虎新闻",
+      "summary": "21 个世界杯迷因让您在等待观看自己喜爱的球队时兴奋不已 雅虎新闻",
+      "originalTitle": "21 World Cup Memes Keeping You Hyped While You Wait to See Your Favorite Team - Yahoo News Singapore",
+      "originalSummary": "21 World Cup Memes Keeping You Hyped While You Wait to See Your Favorite Team  Yahoo News Singapore",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iUEVMR0tqMGg2YWZ5SFlhTjZPU2hSM1o1OFJ4dlNvZFVzLVRjd0plUW4zRTFqZFpXdDV1RERzSHI4bmNmMHM0S3BsaHpFUGt0Z3RCSzgxdDNhY0lvNmNsMFBJUDhFREhoQmdMMXIzN1NheHRxWGc?oc=5",
+      "publishedAt": "2026-12-23T17:30:00+00:00",
+      "heat": 52
+    },
     {
       "id": "google-news-senegal-fa-to-distribute-2-45m-to-clubs-from-afcon-and-world-cup-surplus-africasoccer-com",
       "title": "塞内加尔足协将从非洲杯和世界杯盈余中向俱乐部发放245万美元 - AfricaSoccer.com",
@@ -20,6 +56,30 @@
       "heat": 52
     },
     {
+      "id": "google-news-what-to-know-about-erling-haaland-the-norwegian-world-cup-star-finding-viral-fame-off-the-field-abc-news-bre",
+      "title": "关于挪威世界杯球星埃尔林·哈兰的哪些信息，这位挪威世界杯明星在赛场外名声大噪 - ABC 新闻 - 突发新闻、最新新闻和视频",
+      "summary": "关于挪威世界杯球星埃尔林·哈兰的哪些信息，这位挪威世界杯球星在赛场外名声大噪 ABC News - 突发新闻、最新新闻和视频",
+      "originalTitle": "What to know about Erling Haaland, the Norwegian World Cup star finding viral fame off the field - ABC News - Breaking News, Latest News and Videos",
+      "originalSummary": "What to know about Erling Haaland, the Norwegian World Cup star finding viral fame off the field  ABC News - Breaking News, Latest News and Videos",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTkVkZW56VkUyRW5LU2ZWZnlDMVBfb1FVZ2NBbDF0a0RZQUttbkhTbTFVbkxOSzE4M0pjRHJjd1piR2xIODFNTWdmZkJhOENWTkpGWDlZSWVfd013cjIwZG9CelE1TzhVeFdUX3dUaUFIanlONlZ1QjNqcWVxY0V2UWdWYjNmNkVORDY0N21rSndtYjQ1TzMzMUI3LTF4ZUhOSjVPb3BGY9IBrAFBVV95cUxNZFRWMHVLWGFtcXk5R0owbHNxWEQxRGNJa28tckhnVzVvTlRZT0ZFbDR1UldTT2g5ejNGdE0tZndVdEV0Ni04ZDBNQlpDRTVPWVFZVjJtVmZPTjdoRHhEQVRiQjFDRkExYlpXc3psbE9hR0tEdnlOMzA5MEVybnZjVVc5UHZuLTlCZzZKM2xRYzVnZ3JhRjYzYnBLby0zR2VTZ3gtMjhmQmlpQURS?oc=5",
+      "publishedAt": "2026-12-23T16:58:15+00:00",
+      "heat": 60
+    },
+    {
+      "id": "google-news-fifa-s-reported-5-billion-world-cup-windfall-raises-question-of-who-the-game-is-for-ticketnews",
+      "title": "据报道，FIFA 获得 50 亿美元世界杯意外之财，引发了这场比赛为谁举办的问题 - TicketNews",
+      "summary": "据报道，国际足联 (FIFA) 获得 50 亿美元世界杯意外之财，引发了“这场比赛适合谁”的问题",
+      "originalTitle": "FIFA’s Reported $5 Billion World Cup Windfall Raises Question of Who the Game Is For - TicketNews",
+      "originalSummary": "FIFA’s Reported $5 Billion World Cup Windfall Raises Question of Who the Game Is For  TicketNews",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUzFWYXFPV0h5TGhKZS1WOGJMaVgzS3lEUFk5VV9wWjAwU1FLdnlzMFBPeXJSMkZTbEkyM3p4OUlQX0t1elhLS1ZUU0lGb2VrajdxSXlkZkMzWU1UVHJlV2lSWjV6NW5KOHNyaVAxOFpVWmY1OVBmWmN6eEFtcTVKT1R2d3Y?oc=5",
+      "publishedAt": "2026-12-23T16:12:21+00:00",
+      "heat": 60
+    },
+    {
       "id": "google-news-morocco-unveils-major-security-plans-for-2030-world-cup-africasoccer-com",
       "title": "摩洛哥公布 2030 年世界杯重大安全计划 - AfricaSoccer.com",
       "summary": "摩洛哥公布 2030 年世界杯的主要安全计划 AfricaSoccer.com",
@@ -30,6 +90,18 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUTDhlU3JWZFY3ZVZFN3BDeEoxbmFHeWYzQjVxbDRYMmwzTXVaUUdtbzZXeC1NTy1NU3dLelE3VE81Uzd6RjQ3azU1cDQ4eVpKSlk0aTkwdUEwWDNBY1dHVWF0UGR1NXVPNzFoejgtSnptUXlNNEpSTQ?oc=5",
       "publishedAt": "2026-12-23T15:37:38+00:00",
       "heat": 52
+    },
+    {
+      "id": "google-news-the-2026-awfulies-best-studio-shows-hosts-analysts-awful-announcing",
+      "title": "2026 年 Awfulies：最佳演播室节目、主持人和分析师 - Awful Announcing",
+      "summary": "2026 年最糟糕的事情：最佳演播室节目、主持人和分析师",
+      "originalTitle": "The 2026 Awfulies: Best studio shows, hosts, & analysts - Awful Announcing",
+      "originalSummary": "The 2026 Awfulies: Best studio shows, hosts, & analysts  Awful Announcing",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUnA0UVpnNkh5c0h3VTFGbU5meDdRUE5ScWY1eHYwczYyRndjWG4weENLbmFySnc0ZlBza2w5WF94ZGJBWk5KVmd5dzBKcTJDamdsbkhDeDZaVHlHZDhNRFdlVjJsdXh0Y0VTWWdoVHJYekFzUEVIdk5wVTdCMHdQQ3luYWFZY3lMYXdTRWtObFAzUQ?oc=5",
+      "publishedAt": "2026-12-23T15:05:24+00:00",
+      "heat": 44
     },
     {
       "id": "google-新闻-中文-2026世界杯足球赛-美国之音",
@@ -52,7 +124,7 @@
       "translation": "online",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM0s3UlEwQjhuSzUyRnU0UFZnc2ZabFpBVUtpcERZQ1B1QnNvSGR6TzE0RzRiNzhEVV9ocy1ucTBIU2VfZzFPQ3NxZl9hbEF5RTMyZlhZdmtOeDJEdUM1aURwc1lkUHVLV2VnZEJaYjBYd3ZuOXBQNTBtN2c3Vm93N2JZd0NtODVlUXEzTldSbllNYnA5dmVNbS1lXzdCVWNuVXc?oc=5",
-      "publishedAt": "2026-12-23T14:09:49+00:00",
+      "publishedAt": "2026-12-23T14:23:47+00:00",
       "heat": 52
     },
     {
@@ -76,7 +148,7 @@
       "translation": "online",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNE9tcE1HcFR6MWtrSUlxZDNYYlVodkcwc3ZsNDBNQkZqNUFVVUFnN21OdTFkbzNIR0FmcGNmMTY4RUd4cjd6S1o2dXRmRDJpY0swZWN6UVpkUDdQdlpnRVM5bFdqTzFqSWFNbGcwZEoxa2JJTWFQQllKUGdRMDM5Zl9SRnhiUk1rbzd5aDJkbVBvNVZ4dlZwaENfa2Z3N21ydE1zTzluRXZlbE1xYllB?oc=5",
-      "publishedAt": "2026-12-23T13:59:44+00:00",
+      "publishedAt": "2026-12-23T14:00:21+00:00",
       "heat": 52
     },
     {
@@ -116,112 +188,40 @@
       "heat": 44
     },
     {
-      "id": "google-news-netflix-s-world-cup-deal-draws-bipartisan-fire-over-big-sports-events-leaving-free-tv-yahoo-sports",
-      "title": "Netflix 世界杯交易因大型体育赛事放弃免费电视而引起两党批评 - 雅虎体育",
-      "summary": "Netflix 的世界杯交易因大型体育赛事取消免费电视而引起两党批评 雅​​虎体育",
-      "originalTitle": "Netflix's World Cup deal draws bipartisan fire over big sports events leaving free TV - Yahoo Sports",
-      "originalSummary": "Netflix's World Cup deal draws bipartisan fire over big sports events leaving free TV  Yahoo Sports",
+      "id": "google-news-kuwait-s-crown-prince-fifa-president-infantino-to-attend-saudi-super-cup-final-in-kuwait-arab-news",
+      "title": "科威特王储、国际足联主席因凡蒂诺将出席在科威特举行的沙特超级杯决赛 - 阿拉伯新闻",
+      "summary": "科威特王储、国际足联主席因凡蒂诺将出席在科威特举行的沙特超级杯决赛 阿拉伯新闻",
+      "originalTitle": "Kuwait’s crown prince, FIFA President Infantino to attend Saudi Super Cup final in Kuwait - Arab News",
+      "originalSummary": "Kuwait’s crown prince, FIFA President Infantino to attend Saudi Super Cup final in Kuwait  Arab News",
       "translation": "online",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcEgyS2xGWDhock1ObjZ0WFVSOGxVWWZITUNyd0hsNTEzUmk3ZklDTjE5OERlUkpWekRTOHMwTGZtVFlmWmw4WmYwSk1mQmpZZldmbm5LSEM0N0dLUmJlSzRWMUlYLVZTNGxYcDhzX0R6dmQ2VEVjc1lEVkJoUjRyVi1wYm9kMm5rMUFSQ2t0d0VYT1czTzRFcG1n?oc=5",
-      "publishedAt": "2026-12-23T11:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTElnc01WczQ0OUppOU9EY3VfVGJfTHZtU0V5dERld0FtdzI1U1ppZ1g2LXlUTXAzZlhfQzRvTzNoVzNXY2M0eFh2RHA4djlCRVk4cDFUaHpoN0NUb0NfRWtpQmVHYkRLUXFPU0h0Wnk4NGxRYVpuTTZ5RC10ZTlnd3AxcXdhcXhTN19KbVVMbjJoY3RNWFdMSEN4S0l5NlpTZUozdW5JaF9UM0RsLVNPX0R5el9tbHZWWFdKU2FyQ3lFZUx0?oc=5",
+      "publishedAt": "2026-12-23T12:07:33+00:00",
       "heat": 52
     },
     {
-      "id": "google-news-afcon-legal-battle-nigeria-s-world-champions-fifa-crisis-africa-s-10-biggest-sports-stories-in-2026-bsn-spor",
-      "title": "非洲杯法律战、尼日利亚世界冠军、国际足联危机：2026 年非洲十大体育故事 - BSN Sports",
-      "summary": "非洲杯法律战、尼日利亚世界冠军、国际足联危机：2026 年非洲十大体育故事 BSN 体育",
-      "originalTitle": "AFCON Legal Battle, Nigeria's World Champions, FIFA Crisis: Africa's 10 Biggest Sports Stories In 2026 - BSN Sports",
-      "originalSummary": "AFCON Legal Battle, Nigeria's World Champions, FIFA Crisis: Africa's 10 Biggest Sports Stories In 2026  BSN Sports",
+      "id": "google-news-english-reds-into-world-cup-semis-manchester-united",
+      "title": "英格兰红军晋级世界杯半决赛——曼联",
+      "summary": "英格兰红军晋级世界杯半决赛 曼联",
+      "originalTitle": "English Reds into World Cup semis - Manchester United",
+      "originalSummary": "English Reds into World Cup semis  Manchester United",
       "translation": "online",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdU5vcVo5ckViSmZRRGRyejdKa3ZjQWpXaVJBZXVsX3ZVRkVXcUV4S1pvcDhMbTNLQ1I4Qk5yNkFLYnRHcEUyLVdrTGVlLTJjVjJ0OWg2U0ozbklZeWhaUHpxeFIwSURQYmhOVE9IYmMwZkFlSF95UUJSdWJLOXZGTWR3WUkwVXdsYzZuNkZWdE9oQ3F3NkN0VDNvTF9zTG9fZnM4T2gwVXphdGd4UHdCVEo0dnMtcERiM1hON0pVZ0oyeGR4NnV1dWVYUkY?oc=5",
-      "publishedAt": "2026-12-23T10:49:08+00:00",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSXNaZG1udldPaGFrcEItZ3pqVVd6cjlNaDJSd3drTUFTSl9jd2hYMTZ6c1dwdFNaRlE5QlJhWWt4TEQ1X2Y5bGktZTNzV1NkY1F5MDBGanBnRFpQQmF1Y1VCU2hiM2J5dTVtV2RqWmRmMnkydDFzSDZodlRYT1M2YU05RlowSy1pS0w4ZGthQjZrRWZzdDJudFI0SQ?oc=5",
+      "publishedAt": "2026-12-23T11:35:25+00:00",
       "heat": 52
     },
     {
-      "id": "google-news-fifa-ranking-2026-côte-d-ivoire-the-african-country-with-the-biggest-rise-foot-africa-com",
-      "title": "2026年国际足联排名：科特迪瓦，上升幅度最大的非洲国家 - Foot-Africa.com",
-      "summary": "2026 年 FIFA 排名：科特迪瓦，涨幅最大的非洲国家 Foot-Africa.com",
-      "originalTitle": "FIFA ranking 2026: Côte d’Ivoire, the African country with the biggest rise - Foot-Africa.com",
-      "originalSummary": "FIFA ranking 2026: Côte d’Ivoire, the African country with the biggest rise  Foot-Africa.com",
+      "id": "google-news-flamingos-world-cup-winning-coach-busari-takes-charge-of-remo-stars-ladies-leadership-newspapers",
+      "title": "火烈鸟世界杯冠军教练布萨里执教雷莫明星女队 - 领导报纸",
+      "summary": "火烈鸟世界杯冠军教练布萨里执掌雷莫明星女子队 领导力报纸",
+      "originalTitle": "Flamingos’ World Cup-Winning Coach Busari Takes Charge Of Remo Stars Ladies - LEADERSHIP Newspapers",
+      "originalSummary": "Flamingos’ World Cup-Winning Coach Busari Takes Charge Of Remo Stars Ladies  LEADERSHIP Newspapers",
       "translation": "online",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUHpBLWJ4Ry1QMzdkX3NQdDV3SHBYbXo3d0FEU1I2YmZZNHpPR2EwQnJTOFNWU05DNkJ4SHpnMnFKUVExU3pLNlVGWUt0cm82U3c0LXF5aXFUT0NkZGU5dEtGQ0s4Q1NwMWJRdDVwczVjbjZib3hpVVFWYmFkVDlma3JUYmJkR2R5cXMtTzNsdm5PVGRLV3pDRWZXdGJWNGhvNlBxMGVOYWJrU3pXUWZObVlfYw?oc=5",
-      "publishedAt": "2026-12-23T10:42:15+00:00",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOFg4QW9MVS1FQm5xSlE5Q2s5ZUtpX1VvTHJZQXk5VVhWT3lKck5ZN2lXMWdQeWxiX01aVE9RSUdGdWY5RU1CRTFxVlFlc0l4ajNHY3dDWm1SalJSUEg0LXdrUGlKR3c0dmRQUlB2M2h2SDBmRkM1cFFCYkNfMVhNckFxMWlRUGg4QlhzLWtZaHVrb0d6ZjdNWW1uNjNydw?oc=5",
+      "publishedAt": "2026-12-23T11:27:26+00:00",
       "heat": 52
-    },
-    {
-      "id": "google-news-kansas-city-s-world-cup-countdown-clocks-are-here-to-stay-here-s-where-to-see-them-kcur",
-      "title": "堪萨斯城的世界杯倒计时将继续进行。在这里可以看到它们 - KCUR",
-      "summary": "堪萨斯城的世界杯倒计时将继续进行。在这里可以看到他们 KCUR",
-      "originalTitle": "Kansas City’s World Cup countdown clocks are here to stay. Here’s where to see them - KCUR",
-      "originalSummary": "Kansas City’s World Cup countdown clocks are here to stay. Here’s where to see them  KCUR",
-      "translation": "online",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQUJYRjVoUHZqcGg1ekdiOHI3aXBLdDlXSHdhVlQyVlB1VHJvdGtyZzFmYlVCTWJ0eURFWkhKOV9mQktTRjRjUDNkdHN3cWxuT1AzLUViWk1sQ2xLdjJSZEt6TzdvMld6d0R4WjcwS0gwX0pPTWdRbmpldjRhcGFOWnowUQ?oc=5",
-      "publishedAt": "2026-12-23T10:03:59+00:00",
-      "heat": 52
-    },
-    {
-      "id": "google-news-asian-nations-make-their-mark-across-fifa-tournaments-in-2026-the-peninsula-qatar",
-      "title": "亚洲国家在 2026 年 FIFA 赛事中留下印记 - 卡塔尔半岛",
-      "summary": "亚洲国家在 2026 年 FIFA 赛事中留下印记 卡塔尔半岛",
-      "originalTitle": "Asian nations make their mark across FIFA tournaments in 2026 - The Peninsula Qatar",
-      "originalSummary": "Asian nations make their mark across FIFA tournaments in 2026  The Peninsula Qatar",
-      "translation": "online",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTmtMUUdfbDVnT0Y0OVFhbS14NjJqMkNpVHppOVkzNzRCRVY1bE4xZXF2ZUhxVUc2MWNzMkFsLUJiejNJTGpnRDFwWGtITFpVbU5JUmNfNmd2V29qMGdLZ1dFWmpsY3FQUjJ4VEM0M3ptbS1OUUhzeXlpRWF4UVpvNEZlQk0yVXM5SlVwSHdEcXBubTFYeWxhVjdMNl9MSTZKTlA5WGlKTUoyY2k3Sk5V?oc=5",
-      "publishedAt": "2026-12-23T09:01:13+00:00",
-      "heat": 52
-    },
-    {
-      "id": "google-news-financial-woes-administrative-shifts-mark-indian-football-in-2026-rediff-com",
-      "title": "2026 年印度足球将面临财务困境和行政调整 - Rediff.com",
-      "summary": "2026 年印度足球将面临财务困境和行政调整 Rediff.com",
-      "originalTitle": "Financial Woes, Administrative Shifts Mark Indian Football In 2026 - Rediff.com",
-      "originalSummary": "Financial Woes, Administrative Shifts Mark Indian Football In 2026  Rediff.com",
-      "translation": "online",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYkdMOEJEa0l4aE5nU1M5UjhuaXJHXzlFSzVUU3dJUDlhQlBNLVVZdVdnZTdVd1kwMmZhbmRfWkNoc2hvcFc0TXUxaVhvNkVTaHB0U19lQUF5cFMzSjlVcm41bVNWVnd5T3NCdDhNdTM4ZnJvOTRSQzRITUZIWnZTVG5STllWRHB3cWVRMVk5OHJNbi1kalhqN25TVGFJZ0JpY3dsVDB6Y0rSAasBQVVfeXFMUDBfck9PZ2ZKVUhPczJnZXRfTjNXNDdPRGtkWm5VNFgySlBpZzlnZU1xTDVuN2l3clRIM2pudGxnc2l6Qzk5ZVp1TFN4UVZyZk9IY2dBblBxYlNncnpqaDNDbWwwaXdMZk1lZmdYc2xIV1FMOHVqU1VTX21aZVNWNGsxNy1kSWg3Ulp0UXFVM2IycDB6TXdDMXVpQTJJQk4yVmltSGIyRmJ1czB3?oc=5",
-      "publishedAt": "2026-12-23T08:57:11+00:00",
-      "heat": 44
-    },
-    {
-      "id": "google-news-controversial-world-cup-star-beats-messi-to-biggest-award-in-argentina-score-nigeria",
-      "title": "备受争议的世界杯球星击败梅西获得阿根廷最高奖项 - Score尼日利亚",
-      "summary": "备受争议的世界杯球星击败梅西获得阿根廷最大奖项",
-      "originalTitle": "Controversial World Cup star beats Messi to biggest award in Argentina - Score Nigeria",
-      "originalSummary": "Controversial World Cup star beats Messi to biggest award in Argentina  Score Nigeria",
-      "translation": "online",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXphdVlEU2Y5N29iMnhoaVBfbVMzd3k1VGk3d3Y1NENRbnR0U0YtTVlwNV9LSGNIMEROdGxpdVFSYlpQY3R3WHdlRnhXQVN6YUZ1WjZxTXBxYThsQ0FORk10V1lEYVJyOTl0ZlMyR3d3cng3blY4X21FTC1vSTluTEpCanFUdTdSdUg5Y2FzcHFrTnBzbUdoRkh4NlVSYm1Q?oc=5",
-      "publishedAt": "2026-12-23T08:00:22+00:00",
-      "heat": 52
-    },
-    {
-      "id": "google-news-football-in-2026-major-titles-awards-and-transfers-as-spain-headline-standout-moments-olympics",
-      "title": "2026 年足球：主要头衔、奖项和转会成为西班牙的头条新闻 - 奥运会",
-      "summary": "2026 年足球：主要冠军、奖项和转会成为西班牙奥运会的头条新闻",
-      "originalTitle": "Football in 2026: Major titles, awards and transfers as Spain headline standout moments - Olympics",
-      "originalSummary": "Football in 2026: Major titles, awards and transfers as Spain headline standout moments  Olympics",
-      "translation": "online",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUnlFbGptMHE0Vmt0LXBrcXRYSl92bC1qRncxX2xLSzhXWk9yZ3E3Y2FxR3Y3Tjk4NzNDeklHdjJ5VXBRdDU4YXZtMEF2elpVajI0VF9CQW5JUmJlU2dWVnZVYVIzTjVTRlRvR1RvQTdvZEMyX2JtWXBFbDZ1QUl2YnpQMUZjakhXR3BZQ2NLd3RQM3JLdUVDXzBGRXJDMzdieWdEUmt3LVNIdy1a?oc=5",
-      "publishedAt": "2026-12-23T07:59:00+00:00",
-      "heat": 44
-    },
-    {
-      "id": "google-news-year-ender-2026-messi-ronaldo-gone-germany-and-brazil-stunned-how-spain-conquered-the-world-gujarat-samachar",
-      "title": "2026 年末：梅西、C 罗离去，德国和巴西震惊：西班牙如何征服世界 - Gujarat Samachar",
-      "summary": "2026 年末：梅西、罗纳尔多离开，德国和巴西震惊：西班牙如何征服世界古吉拉特邦萨马查尔",
-      "originalTitle": "Year Ender 2026: Messi, Ronaldo Gone, Germany and Brazil Stunned: How Spain Conquered The World - Gujarat Samachar",
-      "originalSummary": "Year Ender 2026: Messi, Ronaldo Gone, Germany and Brazil Stunned: How Spain Conquered The World  Gujarat Samachar",
-      "translation": "online",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVWwyVENwTDRJUGJXczNPSlNIN19XUk82aTV6b3FOWnY2b1dtUjUybThMTDc2TWQ1cV9iQWtOU1ZpZTNPb2VDcjV0OU9tbTZ5cS1vN0JWd0NjMVJWdi04b3NKQWdtVS1PRkdFYVlIeHNVeWxvWURQcTlzUUtydUl4VFJuSWNQVW9EdUk5aloyYWFsTk1fR29lWlNLbzI4TTRIM0dpZnRIWTI0R2JoWi1QMHBGX05uVnBERHM0Qm9wV0U1dEJBOERrS05yZkdmczRaUURtQUZXMHFUUUlQZzV2a3Ezcmtsdw?oc=5",
-      "publishedAt": "2026-12-23T07:38:06+00:00",
-      "heat": 44
     }
   ]
 }
