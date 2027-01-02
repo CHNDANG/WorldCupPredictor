@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:09:44.215428+00:00",
+  "updatedAt": "2027-01-02T02:51:46.078365+00:00",
   "provider": "Google News RSS + ESPN RSS",
   "sources": [
     "Google 新闻 中文",
@@ -7,6 +7,66 @@
     "ESPN 足球"
   ],
   "articles": [
+    {
+      "id": "google-news-spain-and-the-pinnacle-of-total-football-vietnam-vn",
+      "title": "西班牙和全攻全守足球的顶峰。 - 越南.vn",
+      "summary": "西班牙和全攻全守足球的顶峰。  越南.vn",
+      "originalTitle": "Spain and the pinnacle of total football. - Vietnam.vn",
+      "originalSummary": "Spain and the pinnacle of total football.  Vietnam.vn",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1NcXFEQkZnbWhUS0ZReG5XZldYRmtNWld4ckZjR3dSRENDWkdFbU5Qcm1hYTdnMXBPYm5FWkRRN1RqckxqRmlhN0ZHbU9Ubmd0OU9vUFI4QlpQU0dvUUZTdzdRb0xnM2djbm5DZW5xOGpPc1Q1alFUVFJB?oc=5",
+      "publishedAt": "2027-01-02T01:29:42+00:00",
+      "heat": 44
+    },
+    {
+      "id": "google-news-2026-college-football-playoff-projection-bracket-the-athletic-the-new-york-times",
+      "title": "2026 年大学橄榄球季后赛投影支架 - The Athletic - 纽约时报",
+      "summary": "2026 年大学橄榄球季后赛投影支架 - The Athletic 纽约时报",
+      "originalTitle": "2026 College Football Playoff projection bracket - The Athletic - The New York Times",
+      "originalSummary": "2026 College Football Playoff projection bracket - The Athletic  The New York Times",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQUlDWlhtMEdZOW1QMUFPR01iTFphSUoyX0JKQ1hWS1lkOExyMU5EQVFaZW5CZ204NUZZX21WLWZZS0MySEdGdE1pcEJoUHM2UEZuVUNHNmFUQ2d1aGotaTFsRkpVSjdsX1UyNkRJYnRIZ2s3QzhuRmRxVGs4VGEyRVNQdXk5bWUwM1JneTMtODhmYlBTWUZtY3BR?oc=5",
+      "publishedAt": "2027-01-02T01:23:59+00:00",
+      "heat": 44
+    },
+    {
+      "id": "google-news-2026-a-year-of-records-rivalries-farewells-in-the-nigerian-entertainment-industry-tribune-online",
+      "title": "2026 年：尼日利亚娱乐业充满记录、竞争和告别的一年 - 论坛报在线",
+      "summary": "2026 年：尼日利亚娱乐业充满记录、竞争和告别的一年",
+      "originalTitle": "2026: A year of records, rivalries, farewells in the Nigerian entertainment industry - Tribune Online",
+      "originalSummary": "2026: A year of records, rivalries, farewells in the Nigerian entertainment industry  Tribune Online",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaTNQUDJRVl9sRk8tMWt2bk9uQnk0YUtXR0htVHpkV2x0THJzRnU4V1JTck9XQzNOZkZBQWZqN2VEd3lLQ1l1VElKNElXOThZbzV0OWtsOFNfMTlvbU8wUVFyYlVhYkJ4a3VfWGhHMXpIMmhyTlJNZnAxRGRnWVdGNk1EOUtBNXRtUmhjMnhWRkR5WHhmbXcwTXgzQVJscV95UzRZRlFadG53ZGliSGZB0gG0AUFVX3lxTE40Rkwwb21RTlJzeFRraXc5WXRBbnlST3lNRVJpWThtT3VRQ3FtSXVGakJzVlllSDZkcUJKQmc5QnpDVEFST1ZOaEhxS3NQN0JEXzNGSERSaU5mX3dlNDZmTTFtYmhreEpIZGc3OUJnSjVZdkJ4NXg4SVh6eGh4NHhBOTFIbER2bVJUZ1JWb3V5cmNPS0EtcEdDal9uMVRoOXM0Wk5PQTEzT3loNEJxZHAyUHFwag?oc=5",
+      "publishedAt": "2027-01-02T00:59:00+00:00",
+      "heat": 44
+    },
+    {
+      "id": "google-news-fifa-president-gianni-infantino-mourns-arthur-sales-24-after-mamelodi-sundowns-training-injury-懂球帝",
+      "title": "FIFA president Gianni Infantino mourns Arthur Sales, 24, after Mamelodi Sundowns training injury - 懂球帝",
+      "summary": "FIFA president Gianni Infantino mourns Arthur Sales, 24, after Mamelodi Sundowns training injury  懂球帝",
+      "originalTitle": "FIFA president Gianni Infantino mourns Arthur Sales, 24, after Mamelodi Sundowns training injury - 懂球帝",
+      "originalSummary": "FIFA president Gianni Infantino mourns Arthur Sales, 24, after Mamelodi Sundowns training injury  懂球帝",
+      "translation": "source",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvMFJuNWJLZnROMG9zUEZ1T2V0WVhHWjlKTWhaT3Vna3FCWFlsSHhjSUpRX3pDaEVZVFdkUDFKc3l6bGdYWlJTSHdkcGI3Qkk?oc=5",
+      "publishedAt": "2027-01-02T00:31:00+00:00",
+      "heat": 60
+    },
+    {
+      "id": "google-news-portugal-face-spain-argentina-vs-egypt-in-round-of-16-galaxy-television",
+      "title": "葡萄牙在 16 强赛中对阵西班牙、阿根廷和埃及 - 银河电视台",
+      "summary": "葡萄牙在 16 强赛中对阵西班牙、阿根廷和埃及 Galaxy Television",
+      "originalTitle": "Portugal Face Spain, Argentina vs Egypt in Round of 16 - Galaxy Television",
+      "originalSummary": "Portugal Face Spain, Argentina vs Egypt in Round of 16  Galaxy Television",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTkRsM05JZnZHSkpCejVBTmZ5TWNPR2NlZ1BaRVREOUJwbzk4WTNsRjFrMnNaYmpSbnlRaWJLX2djeVExdEJtRUxkdDV3UHJaOXVmSmtvQUgzOG9abi1pTDVwR1NPa0c4ZG1wWGEtTm5CNkZNSVgxVjFmQTFrQlBUaFQ5VFZhMUdPOHdHLWcyN1M1bkM4d0FxQkJaNno?oc=5",
+      "publishedAt": "2027-01-01T20:54:48+00:00",
+      "heat": 44
+    },
     {
       "id": "google-news-bts-outpaces-world-cup-super-bowl-in-global-posts-on-x-스타뉴스",
       "title": "BTS 在 X 上的全球帖子中超过了世界杯和超级碗 - 스타뉴스",
@@ -32,6 +92,18 @@
       "heat": 52
     },
     {
+      "id": "google-news-lammens-makes-world-cup-debut-but-belgium-go-out-manchester-united",
+      "title": "拉门斯首次亮相世界杯但比利时出局 - 曼联",
+      "summary": "拉门斯首次亮相世界杯，但比利时队出局曼联",
+      "originalTitle": "Lammens makes World Cup debut but Belgium go out - Manchester United",
+      "originalSummary": "Lammens makes World Cup debut but Belgium go out  Manchester United",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRXh1TXBFVUtDam9LTWVJX0JRbzBCcVQ4NU5JS1Q0blBqTFlaRXZLYmRqYkZHdzUxM0ZBcUxKOGQxMW1uUklRRE5aYVhxeWtJVnBfMXI0UGNhM21Zc0xLSUZtWEJ0bVZUV1ZOYjQzM3VWOW5uaTBSVXJEbExoclJVcm50RHFVTTIyVER1UnRrQkFIQQ?oc=5",
+      "publishedAt": "2027-01-01T19:18:37+00:00",
+      "heat": 52
+    },
+    {
       "id": "google-news-neymar-ronaldo-messi-and-the-2026-world-cup-farewell-football-com",
       "title": "内马尔、C罗、梅西和2026年世界杯告别 - Football.com",
       "summary": "内马尔、罗纳尔多、梅西和 2026 年世界杯告别Football.com",
@@ -39,7 +111,7 @@
       "originalSummary": "Neymar, Ronaldo, Messi and the 2026 World Cup Farewell  Football.com",
       "translation": "online",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5oblMwdWxLOTBGRGdfZXp6TFlsZEZiYktIM1NlRmxfTURiTmJrdFZNaTFLVjVXNm1vZ1h5MUZ3ZWlQbmlaMDZSdzVwdXE1Vm9m?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4xTFM5bDJKNWVWZ2taZllVVjVUc0NQbWMyLWlQczBIeUdxSGpaN2JyNHJPNzFhSFFrVWhQbUZBc2UxYjlGUDRnQi1IZGFCZ0JL?oc=5",
       "publishedAt": "2027-01-01T19:05:24+00:00",
       "heat": 52
     },
@@ -52,7 +124,7 @@
       "translation": "online",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZFpiQ05DWUpEZG1TVHhSMDlTZ2EtLXREeEo4NXdkLTVDNDQ5bUoxWE43RVFVX0lYUlhiVWRKbEluaDNQQTFVa3l1cDN3SzZhUXRvN2dRMEF6VTdhMXdyWTFfdjFjNnJQWjZid1lPZHBxbUpMODdFSDlPc0tWRnZNaUZ3?oc=5",
-      "publishedAt": "2027-01-01T18:19:45+00:00",
+      "publishedAt": "2027-01-01T18:21:35+00:00",
       "heat": 44
     },
     {
@@ -80,6 +152,18 @@
       "heat": 44
     },
     {
+      "id": "google-news-2026-nigeria-s-most-unforgettable-moments-in-sports-sporting-tribune",
+      "title": "2026 年：尼日利亚体育界最难忘的时刻 - 《体育论坛报》",
+      "summary": "2026 年：尼日利亚体育界最难忘的时刻《体育论坛报》",
+      "originalTitle": "2026: Nigeria’s most unforgettable moments in sports - Sporting Tribune",
+      "originalSummary": "2026: Nigeria’s most unforgettable moments in sports  Sporting Tribune",
+      "translation": "online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMEM4V055VzZjR2ZkNGZlZlhpTDRZM0xhNFA5cnk3ajhJdjNkWkhvV25hbmVaS1BkRHpMWGM5Ym9GT0RUYzVmTzJva0htQkhnSmpZMXpDSENQZGJZc0l6SWtscTRIVFg5RmxqY1ExQ0RsM1ZCSFNkTFFlc0o2aFFVdDY3QndzQQ?oc=5",
+      "publishedAt": "2027-01-01T16:25:04+00:00",
+      "heat": 44
+    },
+    {
       "id": "google-news-looking-back-at-the-top-10-best-football-moments-of-2026-to-remember-in-2027-sportscape-magazine",
       "title": "回顾 2026 年 2027 年值得铭记的十大最佳足球时刻 - Sportscape 杂志",
       "summary": "回顾 2026 年 2027 年值得铭记的 10 个最佳足球时刻",
@@ -102,18 +186,6 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSUxvejEza0hSaklIZ1AyQWNrV0gzbDIzUXVqMUhiNEwxU2RlWFBUZjBtQVBZU1RnNU1UN29ndWxFVFZIWENmLV9iZkxCeWJ6RU9QejF1YkRJN1VDRGZuZUwtQkwxczFkVTkxdnA1dDBsTzBQU1NBcFo4aS16S0ZaX3FneXZOM0RSRW4yRA?oc=5",
       "publishedAt": "2027-01-01T15:54:56+00:00",
       "heat": 44
-    },
-    {
-      "id": "google-新闻-中文-2026世界杯足球赛-美国之音",
-      "title": "2026世界杯足球赛 - 美国之音",
-      "summary": "2026世界杯足球赛  美国之音",
-      "originalTitle": "2026世界杯足球赛 - 美国之音",
-      "originalSummary": "2026世界杯足球赛  美国之音",
-      "translation": "source",
-      "source": "Google 新闻 中文",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE14SDJVQnBKUkEzbUhiNnZpZlI3SFlkS1NHcnZuUXJZZWRyNlZKOGg5X3VPU3JqRGRlTDYtV1FZSUdUTXdtVHd5akpnRkJDNFlJ?oc=5",
-      "publishedAt": "2027-01-01T15:25:06+00:00",
-      "heat": 52
     },
     {
       "id": "google-news-super-falcons-nigeria-to-miss-world-cup-and-5-other-major-tournaments-in-2027-afrik-foot",
@@ -149,78 +221,6 @@
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUGQ0UGFvUWExeEczWF9zMDUxR2d4SEYzOFNyS1BIQk5QTTBRVjZuaUpIdy1YamZCRm4wREhYQTVtbDNTV0drN2Vqa01WSFBGRHRkMUs4bFlUT3pUdzUwdEtlUjhHSDBMVWp6a0xHT09JVkl0V1IxYl9vcWRlZFBGVURaY184SXdEWUJDeGRHc2YzUm9jNGN1cXpiaGptQ0E1SGVqbGpuRXpLVW9PeE9FRjlfNE9nVXlkWENHOWs3N0RFLWtx?oc=5",
       "publishedAt": "2027-01-01T13:43:14+00:00",
-      "heat": 44
-    },
-    {
-      "id": "google-news-cristiano-ronaldo-leads-forbes-2026-earnings-list-with-300m-messi-second-on-145m-懂球帝",
-      "title": "Cristiano Ronaldo leads Forbes 2026 earnings list with $300m, Messi second on $145m - 懂球帝",
-      "summary": "Cristiano Ronaldo leads Forbes 2026 earnings list with $300m, Messi second on $145m  懂球帝",
-      "originalTitle": "Cristiano Ronaldo leads Forbes 2026 earnings list with $300m, Messi second on $145m - 懂球帝",
-      "originalSummary": "Cristiano Ronaldo leads Forbes 2026 earnings list with $300m, Messi second on $145m  懂球帝",
-      "translation": "source",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tZVpPYkpqSXRwRjREendxemJVOGJuR1lCR3p3SUN6UzFTRTMtM2tRVFBlYi1xdzBUak1lQTZNYjBzc1pvUmRTVWI3UmNxcWM?oc=5",
-      "publishedAt": "2027-01-01T13:21:00+00:00",
-      "heat": 44
-    },
-    {
-      "id": "google-news-what-stood-out-most-for-themba-zwane-during-sundowns-dramatic-2026-farpost-za",
-      "title": "在日落戏剧性的 2026 年中，Themba Zwane 最引人注目的是什么 - FARPost ZA",
-      "summary": "在 Sundowns 戏剧性的 2026 年期间，Themba Zwane 最引人注目的是什么 FARPost ZA",
-      "originalTitle": "What stood out most for Themba Zwane during Sundowns’ dramatic 2026 - FARPost ZA",
-      "originalSummary": "What stood out most for Themba Zwane during Sundowns’ dramatic 2026  FARPost ZA",
-      "translation": "online",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMUZRemdmV3JVeFRtV2ZEVk9obFBrV1RrcGprMnBvTkxXLUllNXIyNUlwWEN0eW5rT19SaGFjM0dJS2VwREF0aFppLU5pNjFLOHA5d2xyX2hOOXBkRnpmckNLY2JVXzZQSXVDRTlwQ3ZoZ3JXanoyLWlFZDlRVXZraHExN1FNTjB6WTFYMW1TQXA4TWh2VEE?oc=5",
-      "publishedAt": "2027-01-01T12:35:40+00:00",
-      "heat": 44
-    },
-    {
-      "id": "google-news-2026-was-my-toughest-year-mentally-grealish-punch-newspapers",
-      "title": "2026 年是我精神上最艰难的一年 – Grealish - Punch Newspapers",
-      "summary": "2026 年是我精神上最艰难的一年 – Grealish Punch Newspapers",
-      "originalTitle": "2026 was my toughest year mentally – Grealish - Punch Newspapers",
-      "originalSummary": "2026 was my toughest year mentally – Grealish  Punch Newspapers",
-      "translation": "online",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lTVQwZDVheDBMT0ttbEo5bE9kUmZEUWZraWJXdXJFMWRrS3VncW0zdXF0R0IwblAzYUlfWWE3TGNpbi1UYkQ2VzhQQmRoZU5XVFgwZkwzZXE5WFJhc1dnM0ZNY05OSEUwaXc1ajhIeXlWZw?oc=5",
-      "publishedAt": "2027-01-01T12:35:08+00:00",
-      "heat": 44
-    },
-    {
-      "id": "google-news-retiring-fire-officer-in-kozhikode-receives-rare-2026-world-cup-coin-as-farewell-gift-onmanorama",
-      "title": "科泽科德退休消防官收到罕见的 2026 年世界杯硬币作为告别礼物 - Onmanorama",
-      "summary": "科泽科德退休消防官收到罕见的 2026 年世界杯硬币作为告别礼物 Onmanorama",
-      "originalTitle": "Retiring fire officer in Kozhikode receives rare 2026 World Cup coin as farewell gift - Onmanorama",
-      "originalSummary": "Retiring fire officer in Kozhikode receives rare 2026 World Cup coin as farewell gift  Onmanorama",
-      "translation": "online",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMXRpMDZzNHlWODR1N3UzOFZJd2NtMkRvMTk2anlaR09GcWRBOUp3R1YtbXZZYWVES2FlNGFFTU5ScUNoVEtYNTVsV3NiS25HNGhLbGdzWng1YW1uc3ozb0lTbTRhRGIyQVJPVF9oa20yM0RmY3l3Ym1IbllfWHdLLWp0YTJKa185ajlzWHlqM1pJblJm?oc=5",
-      "publishedAt": "2027-01-01T12:27:57+00:00",
-      "heat": 52
-    },
-    {
-      "id": "google-新闻-中文-fifa团结基金-cfr克卢日或获约57-7万美元-懂球帝",
-      "title": "FIFA团结基金：CFR克卢日或获约57.7万美元 - 懂球帝",
-      "summary": "FIFA团结基金：CFR克卢日或获约57.7万美元  懂球帝",
-      "originalTitle": "FIFA团结基金：CFR克卢日或获约57.7万美元 - 懂球帝",
-      "originalSummary": "FIFA团结基金：CFR克卢日或获约57.7万美元  懂球帝",
-      "translation": "source",
-      "source": "Google 新闻 中文",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qQlNLNVhlXzN1U0d4d1AzVUI2SUZVdGdFalBLNkwybk40ZzZfTzFNMjFZNVNfOTZZdmExNVc1ZlF2X0h4SGs5MzBWeEVRZw?oc=5",
-      "publishedAt": "2027-01-01T10:49:00+00:00",
-      "heat": 52
-    },
-    {
-      "id": "google-news-cardoso-on-sundowns-2026-it-could-have-been-much-worse-after-psg-final-loss-懂球帝",
-      "title": "Cardoso on Sundowns' 2026: \"It could have been much worse\" after PSG final loss - 懂球帝",
-      "summary": "Cardoso on Sundowns' 2026: \"It could have been much worse\" after PSG final loss  懂球帝",
-      "originalTitle": "Cardoso on Sundowns' 2026: \"It could have been much worse\" after PSG final loss - 懂球帝",
-      "originalSummary": "Cardoso on Sundowns' 2026: \"It could have been much worse\" after PSG final loss  懂球帝",
-      "translation": "source",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FaVRSTHJBazdpLXFZVkRncjhLdlM1aVZfaVF2T0ppQWctdFpBbjBQVGFRMGxZd3ZpWDB4Y0lmS1BQODlXMlotNXpfMUlVTDQ?oc=5",
-      "publishedAt": "2027-01-01T10:19:00+00:00",
       "heat": 44
     }
   ]
